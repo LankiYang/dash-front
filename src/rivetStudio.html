@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>铆叔 · 重机枪手动作工坊</title>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:dark;--ink:#101921;--muted:#a3bacb;--gold:#ffc26c;--hair:#314353;--aqua:#a6e4e3}
+body{margin:0;font:15px/1.5 system-ui,"PingFang SC",sans-serif;background:#0e161e;color:#f2f7fb}
+header,nav,.row,footer,.tools,#info,.player{display:flex;align-items:center;gap:9px}
+header,footer,#info{justify-content:space-between}
+header{padding:13px 2.3vw;border-bottom:1px solid var(--hair);background:#14212c}
+h1{font-size:22px;letter-spacing:1px;margin:0}h1 small{color:var(--gold);font-size:13px;letter-spacing:2px;padding-right:14px}
+a{color:var(--aqua);text-decoration:none}a:hover{text-decoration:underline}
+button,select{font:inherit;border:1px solid #3e566b;background:#1b2d3b;color:#e1ecf4;cursor:pointer;border-radius:7px;font-size:14px;font-weight:620;padding:8px 14px;white-space:nowrap}
+button:hover{background:#2d4659}button[aria-pressed=true],#pause{background:var(--gold);color:var(--ink);border-color:#ffdf99}
+:focus-visible{outline:2px solid #88e0e9;outline-offset:1px}button:disabled{opacity:.55}
+main{display:grid;grid-template-columns:minmax(0,1fr) clamp(295px,27vw,395px);height:calc(100dvh - 119px);min-height:475px;overflow:hidden}
+#view{display:flex;flex-direction:column;min-width:0}
+#model{flex:1;position:relative;background:radial-gradient(ellipse 65% 68% at 48% 45%,#486478,#263f54 55%,#112230);overflow:hidden}
+#model:before{content:'';position:absolute;inset:0;background:linear-gradient(#96cceb0a 1px,transparent 1px),linear-gradient(90deg,#96cceb0a 1px,transparent 1px);background-size:50px 50px;pointer-events:none}
+canvas{position:absolute;width:100%;height:100%;touch-action:none;cursor:grab}canvas:active{cursor:grabbing}
+#hud,.tools,#footnote{position:absolute}
+#hud{top:24px;left:28px;pointer-events:none}h2{font-size:clamp(22px,2.45vw,40px);margin:3px 0;font-weight:750;line-height:1.3;text-shadow:0 1px 9px #142632}
+#count{font-size:12px;letter-spacing:1px;color:var(--gold);font-weight:700}
+code,#clock,#list small{font:13px/1.3 ui-monospace,Menlo,monospace;color:#bdd7ed}
+.tools{right:20px;top:20px;gap:6px}
+.tools button{font-size:13px;padding:7px 11px}
+#footnote{left:25px;bottom:18px;color:#bdd2e0;font-size:13px;pointer-events:none}
+.player{background:#162531;border-top:1px solid #405367;padding:15px 2vw;gap:12px}
+#pause{width:74px}input{flex:1;min-width:40px;cursor:pointer;accent-color:var(--gold);margin:0}
+#clock{min-width:115px;text-align:center;font-size:13px;color:#e4edf6}
+aside{display:flex;flex-direction:column;min-height:0;background:#13202b;border-left:1px solid var(--hair)}
+aside nav{padding:17px 17px 12px}aside nav button{flex:1;padding-inline:5px}
+#info{font-size:12px;font-weight:640;letter-spacing:1px;color:var(--muted);padding:0 20px 12px;border-bottom:1px solid var(--hair)}
+#list{flex:1;overflow:auto;scrollbar-color:#54728d transparent;scrollbar-width:thin;overscroll-behavior:contain;padding:7px 11px}
+#list button{display:grid;grid-template-columns:24px 1fr auto;gap:10px;align-items:center;width:100%;text-align:left;border:0;background:transparent;padding:10px;color:#d4e2ed}
+#list button:hover{background:#243747}
+#list button[aria-pressed=true]{background:#2a4354;color:#ffcd85;box-shadow:inset 3px 0 #ffc879}
+#list small{font-size:11px;color:#94b0c6}
+#list button[aria-pressed=true] small{color:#ffda9f}
+#list h3{margin:14px 10px 6px;padding-top:13px;border-top:1px solid var(--hair);font-size:12px;letter-spacing:1.5px;color:#8babbf}
+#list h3:first-child{padding-top:0;border:0}
+footer{border-top:1px solid var(--hair);padding:13px 2.2vw;font-size:13px;line-height:1.7;color:var(--muted)}footer span{white-space:nowrap;font-size:12px}
+#notice{position:fixed;inset:0;background:#12212e;display:grid;place-items:center;color:var(--gold);z-index:2}#notice[hidden]{display:none}
+@media(max-width:950px){#hud{left:15px;top:13px}.tools{right:11px;top:12px}.tools button{font-size:12px;padding:6px 8px}.player{padding:10px;gap:7px}.player button,.player select{font-size:12px;padding:7px 9px}#clock{min-width:95px;font-size:11px}header h1 small,footer span{display:none}}
+@media(max-width:760px) and (orientation:portrait){
+ header{padding:11px 14px}header h1{font-size:18px}header a{font-size:13px}main{display:flex;flex-direction:column;height:auto;min-height:0;overflow:visible}
+ #model{flex:none;height:52vh;min-height:340px}#footnote{font-size:11px;left:14px;bottom:8px}
+ h2{font-size:18px}#hud code{font-size:11px}.tools{top:auto;bottom:9px}
+ .player{flex-wrap:wrap;gap:8px}.player input{order:-1;flex-basis:100%}#pause{width:60px}#clock{margin-right:auto}
+ #list{display:grid;grid-template-columns:repeat(2,1fr);overflow:visible;padding:0 8px 12px}#list button{grid-template-columns:15px auto 36px;gap:4px;font-size:13px;padding:9px 7px}#list small{font-size:10px}
+ #list h3{grid-column:1/-1}aside nav{padding:10px}#info{padding-bottom:7px}footer{padding:10px 14px;font-size:12px}
+}
+@media(max-height:560px) and (orientation:landscape){
+ header{padding:6px 13px}header h1{font-size:16px}header a{font-size:13px}main{min-height:275px;height:calc(100dvh - 37px);grid-template-columns:1fr min(33vw,250px)}
+ #hud{top:7px;left:10px}h2{font-size:17px}#hud code,#count,#clock{font-size:10px}
+ .tools{right:8px;top:8px}.tools button{padding:4px 6px}#footnote{display:none}
+ aside nav{padding:7px;gap:5px}aside nav button{font-size:12px;padding:6px 3px}
+ #info{padding:0 11px 7px;font-size:10px}#list{padding:5px}
+ #list button{font-size:12px;padding:8px;grid-template-columns:15px 1fr auto;gap:4px}
+ .player{padding:6px;gap:5px}.player button,.player select{padding:6px;font-size:11px}#pause{width:auto}
+}
+[hidden]{display:none!important}
+@media(max-width:460px){.tools{right:7px;bottom:7px}.tools button{padding:6px}.tools{gap:4px}#footnote{display:none}#list button{font-size:12px;gap:2px;padding:9px 4px}#list{padding-inline:4px}}
+</style>
+</head>
+<body>
+<header><h1><small>07　/　港口机械师</small>铆叔 · 动作工坊</h1><nav><a href="./角色鉴赏.html#rivet">角色鉴赏</a>　<a href="./大冲锋.html#rivet">进入游戏 ↗</a></nav></header>
+<main>
+<section id="view">
+<div id="model">
+<canvas aria-label="拖动旋转角色，滚轮或双指缩放"></canvas>
+<div id="hud"><div id="count"></div><h2></h2><code></code></div>
+<div class="tools"><button id="team">换蓝队</button><button id="eye" hidden>持枪视角</button><button id="skeleton" aria-pressed="false">骨骼</button><button id="reset">复位</button></div>
+<span id="footnote">拖动旋转　·　双指或滚轮缩放</span>
+</div>
+<div class="player">
+<button id="pause">暂停</button>
+<input id="seek" type="range" min="0" max="1000" step="1" value="0" aria-label="动作进度">
+<output id="clock"></output>
+<select id="speed" aria-label="播放速度"><option value=".1">0.1 ×</option><option value=".25">0.25 ×</option><option value=".5">0.5 ×</option><option value="1" selected>1 ×</option><option value="2">2 ×</option></select>
+</div></section>
+<aside><nav aria-label="选择骨架"><button id="tp" aria-pressed="true">全身</button><button id="fp" aria-pressed="false">手臂</button><button id="gun">机枪</button></nav>
+<div id="info"><span>动作列表</span><span id="stats"></span></div><div id="list"></div>
+</aside>
+</main>
+<footer><div>切换视角时，同名动作保留进度。选择「手臂」可切换持枪视角，选择「机枪」可单独检查机构。</div><span>空格 播放　·　← → 逐帧</span></footer>
+<div id="notice">正在载入人物和装备…</div>
+<!--game-->
+</body></html>

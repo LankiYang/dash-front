@@ -1,0 +1,460 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>大冲锋 ｜ 七职业早期形象与玩法档案</title>
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:80px}
+:root{--ink:#0d1d32;--night:#091729;--soft:#b6cbe1;--gold:#ffce70;--sky:#8ae3ed;--line:#ced6dc;--paper:#f5f4ef}
+body{font:16px/1.75 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft Yahei",sans-serif;background:var(--paper);color:var(--ink);margin:0}
+h1,h2,h3,p,figure{margin:0}h1,h2,h3{line-height:1.32;letter-spacing:-.025em}h1{font-size:clamp(26px,3.1vw,46px);margin:8px 0 14px}h2{font-size:clamp(25px,2.7vw,34px)}h3{font-size:21px}
+a{color:#005f79;text-underline-offset:4px}a:hover{color:#be4919}button,select,input{font:inherit;color:inherit}button,select{cursor:pointer}button{padding:7px 14px;border:1px solid #b2c2ce;background:transparent;font-size:14px;font-weight:650;border-radius:5px}button:hover{border-color:#cf7e21}button:focus-visible,a:focus-visible{outline:3px solid #e89619;outline-offset:2px}
+.wrap{width:min(91%,1240px);margin:auto}
+header{position:sticky;top:0;z-index:4;background:var(--night);color:#fff;border-bottom:1px solid #283750}
+header div,nav,.title,.flex,.foot{display:flex;align-items:center;gap:16px}header div{height:68px;justify-content:space-between}header a{color:#d2e0f1;text-decoration:none;font-weight:600;font-size:15px}header strong{font-size:26px;font-style:italic;color:#fff2cf;text-shadow:0 2px #ee5935,0 4px #90292a}header a:hover,.dark a{color:var(--gold)}
+nav{gap:30px}small,.index,time,.mono{font:600 13px/1.55 ui-monospace,SFMono-Regular,Menlo,monospace;font-variant-numeric:tabular-nums;letter-spacing:.04em}header small{color:#99aec7;margin-left:15px}
+.dark{color:#f8f9fb;background:linear-gradient(119deg,#0c1e34,#13324a 66%,#10243b);padding:42px 0 38px}
+.hero{display:grid;grid-template-columns:1.64fr 1fr;gap:38px;align-items:center}.hero img{display:block;width:100%;aspect-ratio:16/9;background:#051121;object-fit:contain}
+#frame{overflow:hidden;padding:0;border:1px solid #597993;border-radius:7px;width:100%;display:block;cursor:zoom-in}
+.kicker{color:var(--sky)}.dark p{color:#cfdfed;margin:16px 0 12px}.muted{color:#506678;font-size:15px}
+#caption{margin:10px 0 7px;font-size:21px;color:var(--gold)}.dark time{color:var(--gold)}.hero .links{margin-top:14px}
+.links{display:flex;gap:6px 14px;flex-wrap:wrap;font-size:14px}.links a{text-decoration:none;border-bottom:1px solid currentColor}
+#strip{display:grid;grid-template-columns:repeat(5,1fr);gap:9px;margin-top:20px}#strip button{text-align:left;color:var(--soft);border-color:#395571;padding:8px 10px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#strip button b{display:block;font-size:12px;margin-top:1px;overflow:hidden;text-overflow:ellipsis}#strip button.on{background:#273745;border-color:var(--gold);color:white}#strip button:not(.on) time{color:#a0d1e5}
+section{padding:48px 0;border-bottom:1px solid var(--line)}.title{justify-content:space-between;align-items:end;margin-bottom:15px;flex-wrap:wrap}.index{display:block;color:#ac4b21;text-transform:uppercase;margin-bottom:6px;letter-spacing:.1em}
+.figurebox{display:grid;grid-template-columns:minmax(210px,260px) minmax(0,1fr);margin-top:24px;gap:26px}
+#groups{display:flex;flex-direction:column;gap:4px}
+#groups button{padding:10px 12px;display:flex;justify-content:space-between;align-items:center;border-color:transparent;text-align:left;gap:6px}
+#groups button.on,.filters button.on,.solid{background:#122f49;color:white}
+#groups button:hover{border-color:#12657e}
+#groups button small{color:#53778b}
+#groups button.on small{color:var(--sky)}
+.archive{padding:22px 27px;background:white;border:1px solid var(--line);border-radius:8px;min-width:0}
+.archive .meta{font-size:13px;margin-bottom:10px;color:#55697c}.archive>p{margin:9px 0 16px;color:#456075}
+#thumbs{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:20px}
+.pic{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:5px;overflow:hidden;background:#f8fafc;color:#163657;font-size:14px;font-weight:650;min-width:0;text-decoration:none}
+.pic:hover{color:#ab4816;border-color:#c06e31}.pic span{padding:13px 12px;display:flex;align-items:center;justify-content:space-between;gap:8px}.pic img{display:block;height:142px;object-fit:contain;width:100%;background:#11223a}.pic em{padding:10px;font-style:normal;color:#875115;font-weight:400;font-size:13px}
+.foot{margin-top:16px;background:#e0ebec;padding:15px 18px;color:#334b59;font-size:14px;border-left:4px solid #197082}
+.flex{flex-wrap:wrap}
+#classes .muted{margin:11px 0}
+#classTable{width:100%;border-collapse:collapse;margin:22px 0 0;text-align:left;font-size:15px}
+#classTable th,#classTable td{padding:13px 12px;vertical-align:top;border-bottom:1px solid var(--line)}
+#classTable thead{background:#122f49;color:white}
+#classTable tbody th{font-size:17px;width:16%;white-space:nowrap}
+#classTable small{display:block;color:#526878}
+#classTable td:nth-child(2){width:25%}
+#classTable td:last-child{width:23%;color:#526878}
+#classTable tr[data-playable="true"] td:last-child{color:#00584d;font-weight:600}
+#classTable .links{font-size:15px;gap:4px 16px}
+.matrix{margin:25px 0 8px}.row{display:grid;grid-template-columns:150px 1fr 1fr;border-top:1px solid var(--line);gap:30px;padding:19px 0;line-height:1.7;font-size:15px}
+.row b{font-size:18px}.row li{margin-bottom:5px}.row p:last-child{color:#455c6a}.row .links{margin-top:8px;font-size:13px}.row.head{font-weight:bold;color:#567484;font-size:14px;padding:8px 0}
+.timeline{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin:22px 0 4px}
+.timeline article{background:#fff;padding:22px 19px;border-top:3px solid #155f78}.timeline h3{margin:6px 0 12px}.timeline p{font-size:15px;color:#40566b}.timeline .links{margin-top:13px;font-size:13px}
+.filters{display:flex;flex-wrap:wrap;gap:7px}.filters button{padding:5px 14px}input{background:#fff;border:1px solid #8097a2;border-radius:5px;padding:9px 13px;font-size:15px;max-width:100%}
+#count{font-size:14px;margin:15px 0;color:#4c6773}
+.ref{display:grid;grid-template-columns:100px 270px minmax(0,1fr) 98px;gap:20px;align-items:start;padding:18px 0;border-top:1px solid var(--line)}.ref a{font-weight:bold}.ref p{font-size:14px;color:#425b6a}.ref time{color:#516375}.ref small{display:block;font-family:inherit;font-size:13px;color:#77532a}
+dialog{background:#08111e;color:white;border:1px solid #8997a5;width:min(96vw,1320px);padding:12px;border-radius:6px}dialog img{display:block;width:100%;max-height:78vh;object-fit:contain}dialog::backdrop{background:#071423dd}dialog div{display:flex;justify-content:space-between;gap:8px;align-items:center;margin-top:12px}
+footer{padding:24px 0 42px;color:#637583;font-size:14px}
+@media(max-width:980px){.hero{grid-template-columns:1.4fr 1fr;gap:20px}.hero p{font-size:14px}.row{grid-template-columns:108px 1fr 1fr;gap:14px}.ref{grid-template-columns:80px 200px auto}.ref small{grid-column:2/4}#strip{grid-template-columns:repeat(4,1fr)}header small{display:none}.timeline{grid-template-columns:repeat(2,1fr)}#thumbs{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:740px){nav{gap:13px}header a{font-size:13px}header strong{font-size:20px}header div{height:56px;gap:5px}.hero,.figurebox,.timeline,.ref{grid-template-columns:1fr}.hero article{display:contents}.hero figure{grid-row:3}.hero h1{margin:0}.hero{gap:10px}.hero p,.hero .links,#caption{margin:0}.dark{padding:25px 0}#strip{gap:5px}#strip button{padding:7px 4px;text-align:center}#strip time{font-size:11px}#strip button b{display:none}.archive{padding:17px}#groups{display:grid;grid-template-columns:1fr 1fr;gap:3px}#groups button{font-size:13px;padding:5px}.row{grid-template-columns:1fr;gap:9px}.row.head{display:none}.row p:last-child:before{content:'本地项目　';color:#994815;font-weight:bold}.ref{gap:5px}.ref small{grid-column:auto}section{padding:30px 0}.pic span{padding:9px;font-size:13px}#thumbs{gap:6px}.flex{gap:8px}}
+@media(max-width:740px){
+ #classTable,#classTable tbody,#classTable tr{display:block}
+ #classTable thead{position:absolute;overflow:hidden;clip-path:inset(50%);width:1px;height:1px}
+ #classTable tbody tr{border-top:1px solid var(--line);padding:12px 0}
+ #classTable tbody th,#classTable tbody td{display:flex;align-items:baseline;border:0;padding:4px 0;gap:12px;width:100%}
+ #classTable tbody td:before{content:attr(data-label);flex:none;font-size:13px;font-weight:600;color:#526878}
+}
+@media(max-width:380px){nav{gap:8px}}
+@media print{header,#strip,button,input,.filters,#groups,dialog{display:none}.dark,.dark p,.dark a,#caption,.dark time,.kicker{background:white;color:black}.figurebox{display:block}.row,.ref,.timeline article,#classTable tr{break-inside:avoid}.wrap{width:100%}section{padding:20px 0}a{color:black}}
+#looks{padding:33px 0 30px}
+#looks .index{color:#9a4412}
+#looks h1{margin:5px 0 8px;font-size:clamp(26px,3vw,40px)}
+#looks .title{align-items:center}
+#looks .links{margin:12px 0 17px}
+#bases{border-top:2px solid #18334c}
+.base{display:grid;grid-template-columns:124px 190px 1fr 110px 128px;align-items:center;gap:16px;padding:12px 12px;border-bottom:1px solid #cdd6db}
+.base .job{color:#103454;font-size:18px;line-height:1.3}.job small{display:block;margin-top:3px;color:#557083;font-size:12px}
+.base h3{font-size:16px}.base p{font-size:15px;line-height:1.6;color:#32475a}.base .tag{color:#0a665b;font-weight:650;font-size:13px}
+.base .urls{display:flex;gap:10px;font-size:14px;white-space:nowrap}
+.base:nth-child(odd){background:#fffefa}
+.base figure{grid-column:1/-1;display:grid;place-items:center;padding:12px;border-radius:5px;background:#e3e9ef}
+.base img{display:block;max-width:100%;max-height:420px;cursor:zoom-in}
+#looks .foot{display:block;font-size:14px;margin-top:14px;padding:11px 14px}
+@media(max-width:1050px){.base{grid-template-columns:93px 157px 1fr 84px 115px;gap:8px;padding:9px 6px}}
+@media(max-width:780px){.base{grid-template-columns:auto 1fr auto;gap:5px 13px;padding:14px}.base p{grid-column:1/-1}.base .urls{grid-column:1/-1}.base .tag{grid-area:1/3}.base .job small{font-size:11px}.base h3{font-size:15px}#looks .links{gap:4px 8px}#looks{padding:22px 0}}
+@media(max-width:480px){header a{font-size:12px}nav{gap:7px}header strong{font-size:17px}.base{grid-template-columns:85px 1fr;gap:4px 6px}.base .tag{grid-area:3/1}.base .urls{grid-area:3/2}.base p{grid-row:2}.base h3{font-size:15px}.base .job{font-size:16px}}
+@media(max-width:359px){header nav a[href="#years"]{display:none}}
+#bases.online{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:16px;padding-top:16px}
+#bases.online .base{display:grid;background:#fffefa;border:1px solid #c7d5dc;grid-template-columns:1fr auto;gap:8px 12px;align-content:start;padding:14px}
+#bases.online .job{display:flex;justify-content:space-between;align-items:center;grid-column:1/-1}
+#bases.online .base figure{grid-row:2;padding:0;min-height:162px;overflow:hidden}
+#bases.online .base figure img{width:100%;aspect-ratio:1.5;object-fit:contain}
+#bases.online .base p{grid-area:auto/1/auto/-1}
+#bases.online .base .tag{grid-area:3/2}
+#bases.online .base .urls{grid-area:auto/1/auto/-1}
+#firstperson{padding:32px 0}
+#firstperson .index{color:#9a4412}
+#firstperson .title{align-items:center;margin-bottom:8px}
+#fpGroups{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:20px 0 26px}
+#fpGroups article{padding:20px;border:1px solid var(--line);background:#fffefa;border-radius:6px}
+#fpGroups h3{display:flex;align-items:center;gap:12px}
+#fpGroups h3 small{color:#006757}
+#fpGroups p{color:#344d60;line-height:1.65;margin:9px 0;font-size:15px}
+#fpGroups .links{gap:6px 14px}
+#fpGroups .fpImages{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:12px 0}
+#fpGroups .fpImages button{display:block;padding:3px;background:#132b41;color:white;border:0;cursor:zoom-in}
+#fpGroups .fpImages img{display:block;width:100%;aspect-ratio:4/3;object-fit:contain}
+#fpEvents{margin:12px 0 0;border-top:2px solid #18334c}
+#fpEvents article{display:grid;grid-template-columns:130px 180px 1fr;gap:12px;align-items:baseline;border-bottom:1px solid var(--line);padding:10px 8px;font-size:15px}
+#fpEvents time{color:#985019}
+#fpEvents a{font-weight:650}
+@media(max-width:1100px){header nav{gap:14px}}
+@media(max-width:740px){header nav{gap:9px}#fpGroups{grid-template-columns:1fr}#fpGroups article{padding:14px}#fpEvents article{grid-template-columns:auto 1fr;gap:3px 12px}#fpEvents p{grid-column:1/-1}}
+@media(max-width:480px){header nav{gap:6px}header nav a[href="#years"]{display:none}#fpEvents article{grid-template-columns:1fr}#fpEvents p{grid-column:auto}}
+@media(max-width:362px){header nav a[href="#album"]{display:none}}
+#maps,#replays{padding:32px 0}
+#maps h2,#replays h2{margin:0 0 10px}
+#maps h3,#replays h3{margin:21px 0 9px}
+#maps .foot,#replays .foot{display:block}
+#overhead{margin:18px 0 12px;padding:17px 19px;background:#eaf0f2;border:1px solid #c4d4da;border-radius:7px}
+#overhead .title{align-items:center;margin:0 0 10px;gap:10px}
+#overhead h3{margin:0}
+#overhead p{font-size:15px;line-height:1.64;color:#314658}
+#overhead .angles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:13px 0}
+#overhead figure{padding:12px 14px;border:1px solid #d2dfe3;border-radius:5px;background:#fffefa}
+#overhead figcaption{display:flex;flex-wrap:wrap;gap:4px 14px;justify-content:space-between;align-items:center}
+#overhead figcaption strong{font-size:16px}
+#overhead figcaption small{color:#97551e}
+#overhead figure p{margin-top:4px;font-size:14px}
+#overhead .photo:not(:empty){margin:12px 0 2px;text-align:center}
+#overhead .photo button{display:block;padding:0;background:#0d2131;border:0;border-radius:4px;cursor:zoom-in;width:100%;overflow:hidden}
+#overhead .photo img{display:block;width:100%;height:auto}
+#overhead .photo button.turned{position:relative;aspect-ratio:272/550;width:min(100%,245px);margin:auto}
+#overhead .turned img{width:202.206%;position:absolute;top:50%;left:50%;transform:translate(-50%,-50%) rotate(90deg)}
+#overhead .links{gap:4px 12px}
+#overhead .anglesVideo{margin:10px 0;gap:5px 20px;font-size:15px;font-weight:600}
+#overhead .radarNote{margin:10px 0;padding:8px 13px;border-left:3px solid #197082;background:#f8fbfc}
+#overhead #rotateView{margin-top:9px;padding:4px 10px}
+@media(max-width:700px){#overhead{padding:13px}#overhead .angles{grid-template-columns:1fr}#overhead figcaption{display:grid}}
+#mapList,#launcherHistory{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:17px 0 0}
+#mapList article,#launcherHistory article{background:#fffefa;border-radius:6px;border:1px solid var(--line);padding:16px 18px;display:flex;flex-direction:column}
+#mapList article:first-child{border-left:4px solid #197082}
+#mapList h3{margin:0;font-size:18px}#mapList small{color:#956027;margin-right:13px}
+#mapList p,#launcherHistory p{font-size:15px;color:#344d60;line-height:1.65;margin:6px 0 8px}
+#mapList .links{margin-top:auto;gap:4px 13px;font-size:13px}
+#mapList article[hidden]{display:none}
+#mapFilter{max-width:100%;min-width:0;width:230px;border:1px solid var(--line);border-radius:5px;padding:7px 12px;font-size:15px}
+#matchVideos{margin:15px 0 25px;border-top:2px solid var(--ink)}
+#matchVideos article{display:grid;grid-template-columns:210px 211px 1fr;gap:14px;font-size:15px;align-items:baseline;padding:11px 0;border-bottom:1px solid var(--line)}
+#matchVideos time{color:#995022}
+#launcherHistory{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media(max-width:1050px){header small{display:none}}
+@media(max-width:870px){#matchVideos article{grid-template-columns:auto 1fr;gap:2px 15px}#matchVideos p{grid-column:1/-1}}
+@media(max-width:700px){#mapList,#launcherHistory{grid-template-columns:1fr}#matchVideos article{grid-template-columns:1fr}}
+@media(max-width:480px){header nav a[href="#gameplay"]{display:none}header nav{gap:5px}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><a href="#top"><strong>大冲锋</strong><small>FINAL COMBAT　／　研究档案</small></a><nav><a href="#looks">人物</a><a href="#maps">地图</a><a href="#replays">录像</a><a href="#firstperson">持枪</a><a href="#album">图像</a><a href="#classes">职业</a><a href="#gameplay">玩法</a><a href="#years">版本</a><a href="#references">文献</a></nav></div></header>
+<main id="top">
+<section id="looks" class="wrap" aria-label="七职业早期形象">
+<div class="title"><div><span class="index">2011 — 2013　 /　 端游人物档案</span><h1>七个职业最初长什么样？</h1></div>
+<button class="solid" id="loadLooks" aria-pressed="false">在线查看七张原图</button></div>
+<p class="muted">按职业登场时的报道和人物图整理，日期为资料月份。医疗兵的预告明确说明免费，其他职业的首发图无法证明每一版新账号都默认选中同一人物。</p>
+<div id="leadSources" class="links"></div>
+<div id="bases"></div>
+<p class="foot">战翼属于可选装饰。火焰兵小丑的笑脸面具是个人造型，火箭兵的首发人物戴消防帽。牛仔警花、海盗和警长均为后续新增人物。点「原图」可单独查看，预览需联网。</p>
+</section>
+<section id="maps" class="wrap" aria-labelledby="mapTitle">
+<span class="index">战场档案　/　历史地图</span>
+<h2 id="mapTitle">从风车小镇出发</h2>
+<p>手机实录里的主街、喷泉、外楼梯与基地车，都能在风车小镇的攻略中找到对应地标。</p>
+<div id="overhead" role="region" aria-labelledby="overheadTitle">
+<div class="title"><h3 id="overheadTitle">俯视依据</h3><button id="loadOverhead" aria-controls="townAngles" aria-expanded="false" class="solid">在线查看两张原图</button></div>
+<p>位置主要依据手机实录左上角的雷达。将 2012 年俯视图顺时针旋转 90°，对齐中央喷泉，红方基地车在右下，蓝方在左上。</p>
+<p class="radarNote"><strong>雷达定位　</strong>对照手机录像第 106、108、110 秒，以喷泉中心为起点，红方基地车内的血包图标约在右方 57 像素、下方 125 像素处。再对照加载画面和蓝车俯拍，蓝车比红车更靠近主街中线，两端布局并不镜像对称。</p>
+<div class="angles" id="townAngles">
+<figure><figcaption><strong><small>2012</small>　近垂直俯视</strong><span class="links"><a href="https://i3.sinaimg.cn/gm/2012/0305/U7233P115DT20120305113525.jpg" target="_blank" rel="noopener noreferrer">原图 ↗</a><a href="https://games.sina.com.cn/o/n/2012-03-05/1136590120.shtml" target="_blank" rel="noopener noreferrer">攻略原文 ↗</a></span></figcaption>
+<p>看主街和横街的交点、两端基地车与街边建筑。原图为 550 × 272 像素，红色边框和左下角标识挡住了部分场地。</p><div class="photo"></div><button id="rotateView" hidden aria-pressed="false">顺时针旋转 90°</button></figure>
+<figure><figcaption><strong><small>2011</small>　高处斜俯视</strong><span class="links"><a href="https://i3.sinaimg.cn/gm/cr/2011/0908/2900519573.png" target="_blank" rel="noopener noreferrer">原图 ↗</a><a href="https://games.sina.com.cn/o/z/dcf/2011-09-08/2005424059.shtml" target="_blank" rel="noopener noreferrer">图集原文 ↗</a></span></figcaption>
+<p>从喷泉旁的室外楼梯看向两座风车。适合核对街道、台阶与屋顶的高低关系，画面只覆盖小镇的一部分。</p><div class="photo"></div></figure>
+</div>
+<div class="links anglesVideo">
+<a href="https://www.bilibili.com/video/BV1HDMb6gEx9/?t=4" target="_blank" rel="noopener noreferrer">原版加载全图 · 00:04.57 ↗</a>
+<a href="https://www.bilibili.com/video/BV19nTC6AEoL/?t=9" target="_blank" rel="noopener noreferrer">蓝方基地车俯拍 · 00:09 ↗</a>
+<a href="https://www.bilibili.com/video/BV1FiUJzcEJh/?p=5&amp;t=13" target="_blank" rel="noopener noreferrer">高空录像 · 第 5 段 00:13 ↗</a>
+</div>
+<p>加载画面用于核对全图轮廓，俯拍和高空录像补充车旁道路与建筑关系。雷达读数是录像画面上的像素距离。原图没有比例尺，部分通道被屋顶遮挡，试玩中的地形尺寸为估计值。手机端和早期端游也可能存在版本差异。</p>
+</div>
+<p class="foot"><strong>试玩范围　</strong>主街通往中央喷泉。按 G 或点小地图查看全图，在地图内按 V 或点「实景俯视」。白天和夜间共用一张自建地图。下列「夜晚小镇」是历史上单独列出的图名。</p>
+<div class="title"><h3 id="mapCount" aria-live="polite"></h3><input type="search" id="mapFilter" placeholder="按图名、模式或地标筛选" aria-label="筛选历史地图"></div>
+<p class="muted"><a href="https://zh.wikipedia.org/wiki/大衝鋒" target="_blank" rel="noopener noreferrer">中文维基百科</a>主要介绍玩法和职业。百度百科与中关村在线两份目录合计可核对 17 个不同图名，版本报道补充了末日街区、祭祀圣坛和极地兵团。此处仅列已查到出处的地图。</p>
+<div id="mapList"></div>
+</section>
+<section id="replays" class="wrap" aria-labelledby="videoTitle">
+<span class="index">对战录像　/　地图与武器</span><h2 id="videoTitle">从哪里看清地标和火箭筒</h2>
+<p class="muted">外链跳转到原站的相应片段，部分会提前一两秒播放。不同客户端、服务器和战斗模式分开记录。手机录像的时间从本地文件开头算起。</p>
+<div id="matchVideos"></div>
+<h3>常规火箭炮和遥控型火箭炮</h3>
+<div id="launcherHistory"></div>
+<p class="foot"><strong>试玩设定　</strong>标准火箭筒采用手机录像里的 4/30 读数，火箭弹沿直线飞行，触碰目标或地面时爆炸。爆风可伤到自己，也能用来起跳。右键空爆是试玩版自制辅助功能。另选暴怒战将时，使用 2014 年攻略里的附着与遥控规则。</p>
+</section>
+<section id="firstperson" class="wrap" aria-labelledby="fpTitle">
+<div class="title"><div><span class="index">第一人称　 /　 实战静帧</span><h2 id="fpTitle">手握在哪里，枪占多少画面？</h2></div>
+<button id="loadFP" class="solid" aria-pressed="false" aria-controls="fpGroups">在线查看八张实战图</button></div>
+<p class="muted">每个职业对照两张原图。注意准星下方的留白、手腕从哪一边入画，以及手掌和握把的接触处。武器、人物和画幅都会改变构图。</p>
+<div id="fpGroups"></div>
+<h3>切枪、开火与装填的动作时间轴</h3>
+<p class="muted">时间为各片段在原视频中的位置。点击带箭头的来源观看外部视频，播放范围取决于原站。手机实录用于观察动作和战场，不用于确定职业默认服装。</p>
+<div id="fpEvents"></div>
+</section>
+<div class="dark"><div class="wrap">
+<div class="hero"><figure><button id="frame" aria-label="放大当前录像帧"><img id="still" alt=""></button></figure>
+<article><small class="kicker">手机实录　/　核对对战与地标</small>
+<h2>对局操作与武器读数</h2>
+<h3 id="caption"></h3><p id="reading"></p><div id="connections" class="links"></div></article></div>
+<div id="strip" aria-label="切换手机实录时间点"></div>
+</div></div>
+<div class="wrap">
+<section id="album">
+<div class="title"><div><span class="index">01　/　图像考据</span><h2>老截图和装备图</h2></div><small id="stats"></small></div>
+<p class="muted">左侧选图组，点图名可在原站打开。也可点「在线预览本组」读取相应网站的图片。默认离线浏览，不主动连接图站。</p>
+<div class="figurebox">
+<div id="groups"></div>
+<div class="archive"><div id="credit" class="meta"></div><h3 id="imageTitle"></h3><p id="about"></p><div class="flex"><button id="online" class="solid">在线预览本组</button><a target="_blank" rel="noopener noreferrer" id="paper">阅读原文 ↗</a></div>
+<div id="thumbs"></div></div></div>
+<p class="foot">这 105 条图片链接已在桌面 Chrome 中分组加载并通过尺寸检查。分类依据为原文所在章节和图注，未逐幅鉴定内容。旧站可能限制外链，预览失败时可看原文。另有 17173 的 175 张历年相册目录，含壁纸，部分链接与上面可能重复，不能直接相加。</p>
+</section>
+<section id="classes">
+<span class="index">02　/　职业与化身</span><h2 id="classTitle">七个职业，超过五十位可选角色</h2>
+<p class="muted">2013 年 8 月的端游宣传统计了七个职业合计可选的角色数。同一个职业可以有多种人物化身，例如火箭兵可以选海盗或 DJ。战盔、背饰和武器还可以另行搭配。</p>
+<div id="classLinks" class="links"></div>
+<p id="classNote" class="muted">本表列出多个时期的人物示例。首发形象和出处见页首「人物」。七个职业均已开放试玩。表中战斗方式取自历史资料，工程兵在本地部署补给站。<a href="七职业-作战手册.html">查看七职业作战手册</a></p>
+<table id="classTable" aria-labelledby="classTitle" aria-describedby="classNote">
+<thead><tr><th scope="col">职业与分组</th><th scope="col">战斗方式</th><th scope="col">历史人物与化身</th><th scope="col">本地试玩版</th></tr></thead>
+<tbody></tbody>
+</table>
+</section>
+<section id="gameplay">
+<div class="title"><div><span class="index">03　/　机制与差异</span><h2>哪些已经能玩，哪些还缺证据</h2></div></div>
+<p class="muted">武器读数与部分操作沿用实录，角色资料以端游发布图文为依据。端游各时期的规则分开记录。原视频缺少客户端版本号、完整开局和结算，无法确认具体发行方。</p>
+<div class="matrix" id="matrix"></div>
+</section>
+<section id="years"><span class="index">04　/　历史版本</span><h2>职业、装备与模式是逐步加入的</h2>
+<div class="timeline" id="timeline"></div></section>
+<section id="references"><div class="title"><div><span class="index">05　/　资料索引</span><h2>按主题查原文</h2></div><input type="search" aria-label="检索主题或年份" id="query" placeholder="搜索职业、地图或年份"></div>
+<div class="filters" id="filters"></div><p id="count"></p><div id="refs"></div>
+</section>
+<footer>操作部分的 5 帧来自你提供的《时隔多年，在手机上再玩一次大冲锋.mp4》。外部资料由各原站提供。来源包括媒体体验、攻略、版本预告和索引，预告仅代表当时的计划。游戏与图鉴独立运行。</footer>
+</div>
+</main>
+<dialog id="big"><img alt="放大图"><div><span></span><button>关闭</button></div></dialog>
+<script>
+const {sources,debut,stills,photos,images,historicalMaps,clips,launchers}=/*DATA*/
+const $=s=>document.getElementById(s)
+const source=key=>sources.find(a=>a[0]===key)
+const ext=(url,title)=>'<a href="'+url+'" target="_blank" rel="noopener noreferrer">'+title+' ↗</a>'
+const toggleOverhead=$('loadOverhead'),rotateView=$('rotateView')
+rotateView.onclick=()=>{
+ const rotated=document.querySelector('#townAngles .photo button').classList.toggle('turned')
+ rotateView.setAttribute('aria-pressed',String(rotated))
+ rotateView.textContent=rotated?'恢复原图方向':'顺时针旋转 90°'
+}
+toggleOverhead.onclick=()=>{
+ const online=toggleOverhead.getAttribute('aria-expanded')==='false'
+ toggleOverhead.setAttribute('aria-expanded',String(online))
+ toggleOverhead.textContent=online?'收起两张原图':'在线查看两张原图'
+ rotateView.hidden=true;rotateView.setAttribute('aria-pressed','false');rotateView.textContent='顺时针旋转 90°'
+ for(const [i,f] of [...$('townAngles').children].entries()){
+  const slot=f.querySelector('.photo')
+  slot.replaceChildren()
+  if(!online)continue
+  const button=document.createElement('button'),img=new Image(),url=f.querySelector('a').href
+  const label='风车小镇 · '+f.querySelector('strong').textContent
+  button.setAttribute('aria-label','放大原图 · '+label)
+  button.onclick=()=>big(url,label)
+  img.alt=label;img.referrerPolicy='no-referrer'
+  img.onload=()=>{if(i===0&&button.isConnected)rotateView.hidden=false}
+  img.onerror=()=>{button.replaceWith('图片暂时无法载入，可通过原文链接查看。')}
+  button.append(img);slot.append(button);img.src=url
+ }
+}
+$('mapList').innerHTML=historicalMaps.map(({name,description,links},i)=>'<article><h3><small>'+String(i+1).padStart(2,'0')+'</small>'+name+'</h3><p>'+description+'</p><div class="links">'+links.map(([label,url])=>ext(url,label)).join('')+'</div></article>').join('')
+function filterMaps(){
+ const key=$('mapFilter').value.trim()
+ let count=0,exact=historicalMaps.some(m=>m.name===key)
+ Array.from($('mapList').children).forEach((item,i)=>{
+  const {name,description}=historicalMaps[i]
+  item.hidden=exact?name!==key:!(name+description).includes(key)
+  if(!item.hidden)count++
+ })
+ $('mapCount').textContent=key?'匹配 '+count+' 张地图':'有出处的 '+count+' 张历史地图'
+}
+$('mapFilter').oninput=filterMaps;filterMaps()
+$('matchVideos').innerHTML=clips.map(([name,time,note,url])=>'<article><strong>'+(url?ext(url,name):name)+'</strong><time>'+time+'</time><p>'+note+'</p></article>').join('')
+$('launcherHistory').innerHTML=launchers.map(([name,note,url])=>'<article><strong>'+ext(url,name)+'</strong><p>'+note+'</p></article>').join('')
+const cites=keys=>keys.split(' ').map(k=>{const a=source(k);return ext(a[5],a[3])}).join('')
+function select(list,i){[...$(list).children].forEach((b,j)=>{b.classList.toggle('on',j===i);b.setAttribute('aria-pressed',String(j===i))})}
+function button(el,label,fun){const b=document.createElement('button');b.innerHTML=label;b.onclick=fun;$(el).append(b)}
+function big(src,label){
+ const d=$('big');d.querySelector('img').src=src;d.querySelector('span').textContent=label;d.showModal()
+}
+$('big').querySelector('button').onclick=()=>$('big').close()
+$('big').onclick=e=>{if(e.target===$('big'))$('big').close()}
+function show(i){
+ const [,stamp,title,reading,keys]=stills[i]
+ $('still').src=images[i];$('still').alt=title
+ $('frame').onclick=()=>big(images[i],stamp+'　'+title)
+ $('caption').textContent=title;$('reading').textContent=reading
+ $('connections').innerHTML=cites(keys);select('strip',i)
+}
+stills.forEach((a,i)=>button('strip','<time>'+a[1]+'</time><b>'+['枪口与余弹','SPAS','消防斧','复活保护','片尾比分'][i]+'</b>',()=>show(i)))
+show(0)
+$('leadSources').innerHTML=ext(photos.engineer[0][1],'五职业同框图')+cites('firstFive laterFive wardrobe sheriff')
+function showDebut(online){
+ const toggle=$('loadLooks')
+ toggle.setAttribute('aria-pressed',String(online))
+ toggle.textContent=online?'收起七张原图':'在线查看七张原图'
+ $('bases').classList.toggle('online',online)
+ $('bases').replaceChildren()
+ for(const [key,job,person,description,certainty,url] of debut){
+  const [,date,,,site,article]=source(key)
+  const item=document.createElement('article')
+  item.className='base'
+  item.innerHTML='<strong class="job">'+job+'<small>'+date+'</small></strong><h3>'+person+'</h3><p>'+description+'</p><span class="tag">'+certainty+'</span><div class="urls">'+ext(url,'原图')+ext(article,'原文')+'</div>'
+  if(online){
+   const holder=document.createElement('figure'),img=new Image()
+   img.alt=job+' · '+person+' / '+site
+   img.referrerPolicy='no-referrer'
+   img.onclick=()=>big(url,img.alt)
+   img.onerror=()=>{holder.textContent='图片暂时无法预览，可打开原文查看。'}
+   holder.append(img);item.append(holder);img.src=url
+  }
+  $('bases').append(item)
+ }
+}
+$('loadLooks').onclick=()=>showDebut($('loadLooks').getAttribute('aria-pressed')!=='true')
+showDebut(false)
+const fpViews=[
+ ['火箭兵','侧握与肩扛','暴怒战将的左前臂从下方斜伸到枪身侧把，能看到表带和表盘，右手在画外。另一款筒式炮从右侧向准星下方探出，前臂露得很少。',[['launcher',2,'暴怒战将'],['town',1,'筒式炮']]],
+ ['重机枪手','低位射击与竖持','低位持枪时，左拳在枪管左边，腕部有两道浅色条纹，枪管上沿约在画面高度的三分之二处。蓝色机枪竖持时占据右侧。',[['zone',12,'低位持枪'],['town',2,'右侧竖持']]],
+ ['突击手','护木与枪托','左手从下方托住护木，机匣与枪托沿右下角延伸。两张图可以比较护木长度、枪身斜度、手套和袖口露出的范围。',[['beta',10,'封测步枪'],['town',6,'小镇步枪']]],
+ ['医疗兵','弩臂与导轨','弩臂横向展开，中央导轨向准星下方延伸。对比两种弩的宽度、腕部被遮挡的位置和枪体高度。',[['town',8,'银色弩枪'],['mode',2,'金色弩枪']]]
+]
+function renderFP(online){
+ const toggle=$('loadFP')
+ toggle.setAttribute('aria-pressed',String(online))
+ toggle.textContent=online?'收起实战图':'在线查看八张实战图'
+ $('fpGroups').replaceChildren()
+ for(const [name,title,description,refs] of fpViews){
+  const card=document.createElement('article'),view=document.createElement('div'),links=document.createElement('div')
+  card.innerHTML='<h3>'+name+'<small>'+title+'</small></h3><p>'+description+'</p>'
+  view.className='fpImages';links.className='links'
+  for(const [key,index,label] of refs){
+   const url=photos[key][index-1][1],entry=source(key),caption=name+' · '+label+' ／ '+entry[4]+' '+entry[1]
+   links.insertAdjacentHTML('beforeend','<span>'+ext(url,label+'原图')+'　'+ext(entry[5],'出处')+'</span>')
+   if(!online)continue
+   const button=document.createElement('button'),img=new Image()
+   img.referrerPolicy='no-referrer';img.alt=caption
+   button.onclick=()=>big(url,caption)
+   img.onerror=()=>{button.replaceWith('预览失败，请打开原文。')}
+   button.append(img);view.append(button);img.src=url
+  }
+  if(online)card.append(view)
+  card.append(links);$('fpGroups').append(card)
+ }
+}
+$('loadFP').onclick=()=>renderFP($('loadFP').getAttribute('aria-pressed')!=='true')
+renderFP(false)
+const fpEvents=[
+ ['国服 · 火箭兵','00:22.3–00:23.1','枪从画面下方抬起，左臂随侧握把前伸，枪身由倾斜转回低位。',['BV1Bp411R77f',22]],
+ ['国服 · 重机枪手','00:04–00:12','从右侧竖持转至下方，枪管转动并出现枪口闪光，弹壳向右抛出。停射后枪口抬高，左手仍握横把。',['BV1Fp411d7f7',4]],
+ ['国服 · 医疗兵','00:10–00:15','弩身侧转，右手横过弩身操作，随后武器回到射击姿态。',['BV1Wp411d7ko',10]],
+ ['外服 · 突击手','00:10.6–00:11.1','切枪时原武器退出，步枪抬入视野。',['BV11P411V7vn',10]],
+ ['外服 · 突击手','00:18.1–00:19.9','空仓后枪身抬高并侧倾，左手离开护木，移向枪侧再回握。约 00:23.6 再次出现。试玩步枪的装填时间为 1.52 秒。',['BV11P411V7vn',17]],
+ ['手机实录','00:03.5–00:04.5','火箭兵左手离开侧把，开盖、取换弹盘、合盖，再回到握把。'],
+ ['手机实录','00:11.4–00:11.9','霰弹枪收下，换成消防斧。'],
+ ['手机实录','00:12.65–00:13.15','观察挥斧时手腕、斧柄和斧头的移动方向，以及收回时的停顿。']
+]
+$('fpEvents').innerHTML=fpEvents.map(([label,stamp,action,clip])=>'<article><strong>'+(clip?ext('https://www.bilibili.com/video/'+clip[0]+'/?t='+clip[1],label):label)+'</strong><time>'+stamp+'</time><p>'+action+'</p></article>').join('')
+const groups=['town','zone','launcher','kit','gun','engineer','beta','kill','detail','control','mode','machine']
+const names=['小镇街道','小镇占点','暴怒战将','战盔与翅膀','武器系列','工程兵','封测实机','击杀反馈','成就界面','占点说明','对战模式','机甲与飞艇']
+$('stats').textContent=groups.length+' 组　/　'+Object.values(photos).flat().length+' 条独立图链'
+let groupIndex=0
+function album(i,online=false){
+ groupIndex=i
+ select('groups',i)
+ const k=groups[i],a=source(k)
+ $('credit').textContent=[a[4],a[1],a[6]].join('　 /　 ')
+ $('imageTitle').textContent=a[3];$('about').textContent=a[7];$('paper').href=a[5];$('thumbs').replaceChildren()
+ $('online').textContent=online?'收起图片':'在线预览本组'
+ $('online').onclick=()=>album(i,!online)
+ photos[k].forEach(([label,url])=>{
+  const card=document.createElement('a');card.href=url;card.className='pic';card.target='_blank';card.rel='noopener noreferrer'
+  card.innerHTML='<span>'+label+' <b>↗</b></span>'
+  if(online){
+   const img=document.createElement('img')
+   img.alt=a[3]+' '+label;img.loading='lazy';img.referrerPolicy='no-referrer'
+   img.onerror=()=>{const err=document.createElement('em');err.textContent='预览受限，查看原文或原图';img.replaceWith(err)}
+   img.src=url;card.prepend(img)
+  }
+  $('thumbs').append(card)
+ })
+}
+groups.forEach((k,i)=>button('groups',names[i]+'<small>'+photos[k].length+'</small>',()=>album(i)))
+album(0)
+$('classLinks').innerHTML=cites('baike wiki cast roster engineer kit')
+const classRows=[
+ ['火箭兵','进攻','预判弹道，用爆炸封路。',[['海盗','engineer'],['DJ 普雷斯','baike']],'消防救援装'],
+ ['突击手','进攻','用步枪机动突进。',[['上校','colonel'],['龙迷刘易斯','baike']],'原创男突击手'],
+ ['火焰兵','进攻','近距离喷火，给队友灭火。',[['小丑','clown'],['逃犯维恩','baike']],'炉岩 · 气浪与喷火器'],
+ ['重机枪手','防守','预热机枪，持续压制通道。',[['墨西哥湾渔夫','fisher'],['机甲阿诺','baike']],'铆叔 · 港口机械师'],
+ ['工程兵','防守','架设炮台，守住要道。',[['警长克莱德','baike']],'扳手 · 部署补给站'],
+ ['狙击手','支援','开镜蓄力，控制远处视野。',[['牛仔警花','snipers'],['OL 女王','snipers'],['梦魇女孩','snipers'],['海贼卡塔琳娜','baike']],'白隼 · 蓄力长枪'],
+ ['医疗兵','支援','弩枪进攻，治疗队友并充能。',[['护士（职业俗称）','roster'],['小红帽爱莉丝','baike']],'护士服与弩枪']
+]
+$('classTable').tBodies[0].innerHTML=classRows.map(([name,group,action,avatars,model])=>{
+ const names=avatars.map(([title,key])=>ext(source(key)[5],title)).join('')
+ return '<tr data-playable="'+Boolean(model)+'"><th scope="row">'+name+'<small>'+group+'</small></th><td data-label="战斗方式">'+action+'</td><td data-label="人物示例"><div class="links">'+names+'</div></td><td data-label="试玩进度">'+(model?'可玩 · '+model:'仅资料')+'</td></tr>'
+}).join('')
+const rows=[
+ ['兵种与外观','早期的火箭、机枪、突击、狙击、火焰五职业，后来又加入医疗、工程。职业可有多种化身，装饰与武器是不同层次。','七个职业均可使用，无翅膀和面具。新增白隼、炉岩、扳手均采用自制模型。案例包提供职业定位，实战伤害、射速与技能由本地配置决定。','beta medic engineer kit'],
+ ['火箭兵','录像 00:57 显示 4/30，2014 年暴怒战将攻略记录 8/40。两者采用的配置有差异。','标准火箭筒直线触爆，保留溅射和爆风跳。可另选暴怒战将，附着弹可遥控引爆。详见录像栏。','launcher'],
+ ['持续火力','不同兵种有自己的副操作。资料提到预热机枪、狙击蓄力和给队友灭火，说明瞄准不能概括所有右键操作。','重机枪需预热，按住右键可以提前转动枪管。本地采用 100/300 和可拆弹鼓。突击步枪右键缩放，移动和持续扫射会增加散布。护甲和疾行为自制技能。','right heavy'],
+ ['支援与助攻','端游医疗兵可以在攻击以外治疗同伴、参与助攻。','医疗兵用弩枪攻击，按住副操作治疗队友，充能后发动急救波。弩弹按射线判定，未模拟旧端游的完整飞行和无敌机制。','med bow'],
+ ['新增职业','七职业案例表中，狙击手负责远程，火焰兵负责近程持续输出，工程兵负责部署与补给。','白隼开镜蓄力，炉岩用气浪推开敌人，扳手架设恢复生命和备弹的补给站。技能持续时间与补给半径采用本地数值。','right engineer'],
+ ['局内节奏','实录中 SPAS、消防斧、无敌倒计时和复活时换职业的提示可见。早期实测对存活换职有不同说法。','C 键预选，下次复活生效。SPAS 和斧头是共用副武器。机器人发射的炮弹有独立归属，玩家只能引爆自己的弹药。','early beta'],
+ ['地图与补给','手机雷达能定位喷泉和红车血包。另两段录像提供加载全图与蓝车俯拍，蓝车比红车更靠近主街中线。','白天和夜间共用同一地形。地形尺寸由多处地标估算，遮挡部分仍有误差。详见「地图」中的俯视依据。','town zone places'],
+ ['团队竞技','端游资料有可调的目标分数和不同比赛配置。录像接近结束时蓝队为 50，尚未跳出结算。','玩家加四名红方机器人，对战五名蓝方机器人。默认 20 分钟、先得 50 分。这里是本地试玩条件。','types matches'],
+ ['占点','先占领，再积累控制时间。持有方可以在外围防守。历史说明中有累计 210 秒的胜利条件。','自制喷泉争夺局，10 分钟内先到 80 分。独占者越多，读条越快。两队同圈时暂停。已满占的空圈持续得分，击败只计个人分。','control mode'],
+ ['更多玩法','歼灭、双车、刀战、爆破、英雄的目标各异。生化是分阵营的求生对抗，审判侧重合作挑战。玩家操控机器人和载具对抗还有另一套分工。','当前只开放上面两种。双车需要独立路线与终点判定，歼灭需要分回合。载具、合作敌人与事件脚本均未接入。','types machine boss'],
+ ['战况与生涯','赏金、爆头、复仇等有不同反馈，赛后可查看职业表现。录像的六个 LV 槽无法仅凭外观推断其增长公式。','显示真实生命、受击和爆头提示。按十种伤害来源分别累计熟练度，结算标出全场积分最高的 MVP，记六枚勋章和治疗量，整局结束后记入浏览器。等级没有属性优势。','kill detail'],
+ ['局外装备','历史资料记有备战与参战名单、任务、礼盒、合成、强化和战队。不同阶段还引入新材料与饰品。','无付费、抽取或永久战力系统。当前试玩已移除外观换装。在角色鉴赏中可以转身和切换阵营观察。','equipment new wardrobe'],
+ ['线上服务','战队匹配、联赛、积分段位、季末发奖涉及多人及账号。跳跳乐等活动另有开放时间。','局域网扫码功能只分发网页，设备间不会同步战斗。没有在线房间、云存档、战队或赛季。','rank events']
+]
+$('matrix').innerHTML='<div class="row head"><span>项目</span><span>能从资料确认的内容</span><span>这次的本地试玩版</span></div>'+rows.map(([title,a,b,keys])=>'<div class="row"><b>'+title+'</b><div>'+a+'<div class="links">'+cites(keys)+'</div></div><p>'+b+'</p></div>').join('')
+const periods=[
+ ['2011','五个职业和早期试验','选人、武器组合、供给和重生已经是基本循环。年底的机器人对抗又改变了双方人数与角色规模。','beta boss'],
+ ['2012','医疗和局外成长','治疗与掩护给持续火力带来新的配合。成就、强化等系统让玩家能跨对局累积成果。','medic detail equipment'],
+ ['2013','阵地与空中对抗','工程兵把静态防御带进巷战，飞行载具又拓展了视角与交战空间。','engineer machine'],
+ ['2014','同一小镇的多种打法','对照七职业在同一地标附近的攻略，更容易区分武器特性、职业位置和额外穿戴的装备。','town kit'],
+ ['2015','武器系列和动态特效','同色系装备可以横跨七种武器，人物外观也出现较强的动态效果。','gun ghost'],
+ ['2016','赛季与短期活动','排位匹配、战队联赛、限时房间属于不同层次。2018 年的相册收录日期不等于这些功能的发布日期。','rank events archive']
+]
+$('timeline').innerHTML=periods.map(([year,title,p,keys])=>'<article><span class="index">'+year+'</span><h3>'+title+'</h3><p>'+p+'</p><div class="links">'+cites(keys)+'</div></article>').join('')
+const groups2=['全部',...new Set(sources.map(a=>a[2]))]
+let current=0
+function filter(i){
+ current=i;select('filters',i)
+ const q=$('query').value.trim().toLowerCase()
+ const items=sources.filter(a=>(!i||a[2]===groups2[i])&&a.join(' ').toLowerCase().includes(q))
+ $('count').textContent=items.length+' / '+sources.length+' 条资料　·　点标题查看出处'
+ $('refs').innerHTML=items.map(([key,date,cat,title,site,url,kind,body])=>'<article class="ref"><time>'+date+'<small>'+cat+'</small></time><div>'+ext(url,title)+'<small>'+site+'</small></div><p>'+body+'</p><small>'+kind+'</small></article>').join('')
+}
+groups2.forEach((k,i)=>button('filters',k,()=>filter(i)))
+$('query').oninput=()=>filter(current)
+filter(0)
+</script>
+</body></html>

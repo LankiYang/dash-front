@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
+<title>大冲锋 · 角色鉴赏</title>
+<style>
+*{box-sizing:border-box;user-select:none;-webkit-user-select:none;-webkit-tap-highlight-color:transparent}
+@font-face{font-family:ChargeWings;src:url('__ACE_TYPE__') format('truetype');font-display:swap;font-weight:100 900}
+body{margin:0;background:#0b1b2b;color:#eff9ff;font:600 15px 'PingFang SC','Microsoft YaHei',sans-serif;height:100dvh;display:grid;grid-template-rows:auto minmax(0,1fr) auto;overflow:hidden;--gold:#ffda82;--line:#88c5e83d;--cut:polygon(10px 0,100% 0,calc(100% - 10px) 100%,0 100%);--display:ChargeWings,'PingFang SC','Microsoft YaHei',sans-serif}
+header,footer,nav,aside,h1,section{display:flex;align-items:center}
+header,footer{justify-content:space-between;position:relative;z-index:2;gap:8px;background:linear-gradient(110deg,#172e49,#0d1c31 60%,#132842);padding:10px 2.4vw;border-bottom:2px solid var(--line)}
+h1{gap:16px;margin:0;font-size:17px;font-weight:800;letter-spacing:.13em;white-space:nowrap;color:#d8ebfe}
+h1 img{width:clamp(80px,10vw,142px)}
+h1 i{width:5px;height:18px;background:#ffd075;transform:skew(-21deg);box-shadow:8px 0 #ff8b50}
+nav,aside{gap:2px}
+button{font:inherit;white-space:nowrap;cursor:pointer;color:#c7d9ef;padding:10px 16px;background:#26415e;border:none;display:flex;align-items:center;justify-content:center;gap:7px;clip-path:var(--cut);touch-action:manipulation}
+button:hover{background:#315575;color:#fff}
+button:focus-visible{box-shadow:inset 0 0 0 3px #fff}
+button.on{background:linear-gradient(#ffe9a5,#ffb43a);color:#291a1c;box-shadow:inset 0 -4px 0 #db6d23}
+header button.on{background:linear-gradient(#2b9adc,#225da5);color:white;box-shadow:inset 0 -3px #61d9ff}
+header button:last-child.on{background:linear-gradient(#ef6352,#9b3446);box-shadow:inset 0 -3px #ff887c}
+button i{width:9px;height:9px;transform:rotate(45deg);background:#74daff;box-shadow:0 0 10px #4ba3f688}
+button:last-child i{background:#ffaca5;box-shadow:0 0 10px #f65d4b88}
+main{position:relative;min-height:0;overflow:hidden;isolation:isolate;background:radial-gradient(ellipse at 50% 40%,var(--haze,#587896),#274562 45%,#102039 84%)}
+main::before,main::after{content:"";position:absolute;inset:0;pointer-events:none;z-index:-1}
+main::before{background:repeating-linear-gradient(115deg,#b9e9ff09 0 4px,transparent 4px 28px),linear-gradient(90deg,#122642bf,transparent 32%,transparent 68%,#122642bf);mask-image:linear-gradient(#0008,transparent 65%)}
+main::after{top:69%;background:repeating-linear-gradient(90deg,transparent 0 86px,#8dd9fa16 86px 88px),repeating-linear-gradient(transparent 0 67px,#8dd9fa14 67px 69px);transform:perspective(250px) rotateX(61deg) scale(2);mask-image:linear-gradient(transparent 4%,#000 64%)}
+canvas{display:block;position:absolute;inset:0;cursor:grab;touch-action:none}
+canvas:active{cursor:grabbing}
+footer{border-bottom:none;border-top:2px solid var(--line);padding:12px 1.4vw;justify-content:center;gap:1.7vw;flex-wrap:wrap}
+footer nav button{background:transparent;color:#e1f3ff}
+footer nav button[data-type]:not([data-type="-1"]),.roleLabel,em{font:clamp(15px,1.12vw,19px) var(--display);font-synthesis:none}
+footer aside button{background:#274260}
+footer aside button.on{background:#28405b;color:var(--gold);box-shadow:inset 0 -3px #ffab46}
+#spin,#closeup,#flip{background:#17304c;color:#d2e7f5}
+#spin.on,#closeup.on{color:var(--gold)}
+small{position:absolute;left:0;bottom:9px;width:100%;pointer-events:none;display:block;text-align:center;letter-spacing:.07em;font-size:12px;font-weight:500;color:#c0d6e4c9}
+em{position:absolute;top:20px;left:2.3vw;color:#ffda88;pointer-events:none;font-size:clamp(24px,2.8vw,52px);text-shadow:1px 3px #743b2e,1px 5px #101d31}
+em::after{content:attr(data-kit);display:block;color:#e4f7ff;font:600 14px system-ui;letter-spacing:.12em;margin-top:7px;text-shadow:0 2px #14324a}
+.roleLabel{position:absolute;left:0;top:0;border:none;color:#e4f6ff;text-shadow:0 2px 4px #092035;letter-spacing:.11em;background:transparent;padding:4px 13px}
+.roleLabel:hover{color:var(--gold);background:#17334d}
+section{position:absolute;bottom:12px;left:50%;transform:translateX(-50%);width:min(520px,94%);padding:5px 12px;gap:9px;background:#0a192be8;clip-path:var(--cut);box-shadow:inset 0 -2px #6b95b5}
+section button{padding:6px 10px;font:700 13px system-ui;color:#fff;min-width:47px}
+section input{flex:1;min-width:27px;accent-color:#ffbe5b;cursor:pointer;margin:0}
+output{font:700 13px ui-monospace,monospace;color:var(--gold)}
+[hidden]{display:none!important}
+@media(min-width:1500px){footer nav button{padding-inline:18px}}
+@media(max-width:1430px){button,footer nav button[data-type]:not([data-type="-1"]){padding:9px 12px;font-size:14px}}
+@media(max-width:1210px){footer{gap:6px;padding:7px 10px}footer nav{width:100%;justify-content:center}footer nav button{min-width:8vw}footer aside button{min-width:7.3vw}}
+@media(max-width:800px){header{padding:8px 12px}h1{gap:12px;font-size:15px}small{font-size:11px}button,footer nav button[data-type]:not([data-type="-1"]){padding:7px 10px;font-size:13px}}
+@media(max-width:570px){h1{gap:9px;font-size:12px}h1 img{width:70px}header button i{display:none}header{padding:8px 6px;gap:1px}footer{padding-inline:5px}footer nav{display:grid;grid-template-columns:repeat(4,1fr)}footer aside{width:100%;display:grid;grid-template-columns:repeat(6,1fr)}#spin,#closeup{grid-column:span 3}button,footer nav button[data-type]:not([data-type="-1"]){padding:7px;font-size:12px}em{top:12px;left:4vw}em::after{font-size:11px}section{gap:3px;padding-inline:7px}section button{min-width:36px;padding:6px 8px}output{font-size:11px}}
+@media(max-width:374px){h1 i,h1 img{display:none}}
+@media(max-height:520px){header,footer{padding:3px 7px;gap:3px}header img{width:74px}h1{font-size:13px}small{display:none}button,footer nav button[data-type]:not([data-type="-1"]){padding:5px 10px;font-size:12px}em{top:9px;font-size:21px}em::after{margin-top:3px;font-size:10px}section{bottom:4px;padding:2px 10px}section button{padding:3px 10px;font-size:11px}}
+@media(max-height:520px) and (min-width:960px){footer nav{width:auto}footer nav button,footer aside button{min-width:0}}
+@media(max-width:690px) and (min-width:571px){button,footer nav button[data-type]:not([data-type="-1"]){padding-inline:7px;font-size:11px}}
+</style>
+<header><h1><img alt="大冲锋" src="__ACE_LOGO__"><i></i>角色鉴赏</h1><nav><button id="flip" hidden>看背面</button><button data-team="1" class="on"><i></i>蓝队</button><button data-team="0"><i></i>红队</button></nav></header>
+<main><canvas aria-label="可旋转的三维角色"></canvas><em></em><small>拖动旋转 · 滚轮或双指缩放 · 双击还原<span id="hint"> · 点职业单独查看</span></small>
+<section id="timeline" aria-label="动画控制" hidden>
+<button id="play">暂停</button><input type="range" id="scrub" aria-label="动作进度" min="0" max="1000" value="0"><output id="stamp"></output>
+<button id="speed">1×</button><button id="backHit" hidden>正面受击</button>
+</section></main>
+<footer>
+<nav aria-label="选择职业"><button data-type="-1" class="on">全员</button><button data-type="0">火箭兵</button><button data-type="1">重机枪手</button><button data-type="2">突击手</button><button data-type="3">医疗兵</button><button data-type="4">狙击手</button><button data-type="5">火焰兵</button><button data-type="6">工程兵</button></nav>
+<aside><button data-action="0" class="on">持枪</button><button data-action="1">瞄准</button><button data-action="2">奔跑</button><button data-action="3">射击</button><button data-action="4">换弹</button><button data-action="5">受击</button><button id="closeup">近看</button><button id="spin">自动旋转</button></aside>
+</footer>
+<!--game-->
+</html>

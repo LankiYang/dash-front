@@ -1,0 +1,446 @@
+{
+ "town": [
+  [
+   "火箭兵平台",
+   "https://i1.sinaimg.cn/gm/2014/0923/U7233P115DT20140923154014.jpg"
+  ],
+  [
+   "重机枪过道",
+   "https://i3.sinaimg.cn/gm/2014/0923/U7233P115DT20140923154021.jpg"
+  ],
+  [
+   "重机枪近战",
+   "https://i1.sinaimg.cn/gm/2014/0923/U7233P115DT20140923154027.jpg"
+  ],
+  [
+   "狙击木箱",
+   "https://i1.sinaimg.cn/gm/2014/0923/U7233P115DT20140923154032.jpg"
+  ],
+  [
+   "狙击视野",
+   "https://i1.sinaimg.cn/gm/2014/0923/U7233P115DT20140923154036.jpg"
+  ],
+  [
+   "突击路线",
+   "https://i0.sinaimg.cn/gm/2014/0923/U7233P115DT20140923154044.jpg"
+  ],
+  [
+   "火焰兵",
+   "https://i0.sinaimg.cn/gm/2014/0923/U7233P115DT20140923154048.jpg"
+  ],
+  [
+   "医疗兵",
+   "https://i0.sinaimg.cn/gm/2014/0923/U7233P115DT20140923154053.jpg"
+  ],
+  [
+   "工程兵",
+   "https://i1.sinaimg.cn/gm/2014/0923/U7233P115DT20140923154058.jpg"
+  ]
+ ],
+ "zone": [
+  [
+   "炮手主视角",
+   "https://i2.sinaimg.cn/gm/2014/0924/U7233P115DT20140924113010.jpg"
+  ],
+  [
+   "高处交火",
+   "https://i0.sinaimg.cn/gm/2014/0924/U7233P115DT20140924113025.jpg"
+  ],
+  [
+   "侧路防守",
+   "https://i0.sinaimg.cn/gm/2014/0924/U7233P115DT20140924113034.jpg"
+  ],
+  [
+   "补给掩体",
+   "https://i3.sinaimg.cn/gm/2014/0924/U7233P115DT20140924113042.jpg"
+  ],
+  [
+   "火焰兵下落",
+   "https://i0.sinaimg.cn/gm/2014/0924/U7233P115DT20140924113047.jpg"
+  ],
+  [
+   "火焰兵侧击",
+   "https://i0.sinaimg.cn/gm/2014/0924/U7233P115DT20140924113052.jpg"
+  ],
+  [
+   "栅栏阵地",
+   "https://i1.sinaimg.cn/gm/2014/0924/U7233P115DT20140924113057.jpg"
+  ],
+  [
+   "楼梯阵地",
+   "https://i1.sinaimg.cn/gm/2014/0924/U7233P115DT20140924113103.jpg"
+  ],
+  [
+   "前压阵地",
+   "https://i3.sinaimg.cn/gm/2014/0924/U7233P115DT20140924113109.jpg"
+  ],
+  [
+   "靠近基地的狙击位",
+   "https://i3.sinaimg.cn/gm/2014/0924/U7233P115DT20140924113114.jpg"
+  ],
+  [
+   "据点视野",
+   "https://i0.sinaimg.cn/gm/2014/0924/U7233P115DT20140924113119.jpg"
+  ],
+  [
+   "机枪压制",
+   "https://i0.sinaimg.cn/gm/2014/0924/U7233P115DT20140924113124.jpg"
+  ],
+  [
+   "机枪封路",
+   "https://i2.sinaimg.cn/gm/2014/0924/U7233P115DT20140924113131.jpg"
+  ],
+  [
+   "突击下楼",
+   "https://i1.sinaimg.cn/gm/2014/0924/U7233P115DT20140924113138.jpg"
+  ],
+  [
+   "突击点射",
+   "https://i2.sinaimg.cn/gm/2014/0924/U7233P115DT20140924113144.jpg"
+  ],
+  [
+   "突击深入",
+   "https://i3.sinaimg.cn/gm/2014/0924/U7233P115DT20140924113150.jpg"
+  ],
+  [
+   "医疗兵",
+   "https://i1.sinaimg.cn/gm/2014/0924/U7233P115DT20140924113156.jpg"
+  ],
+  [
+   "水池争夺",
+   "https://i0.sinaimg.cn/gm/2014/0924/U7233P115DT20140924113201.jpg"
+  ]
+ ],
+ "launcher": [
+  [
+   "主武器展示",
+   "https://i2.sinaimg.cn/gm/2014/0924/U7233P115DT20140924113346.jpg"
+  ],
+  [
+   "预设落点",
+   "https://i3.sinaimg.cn/gm/2014/0924/U7233P115DT20140924113352.jpg"
+  ],
+  [
+   "补给附近",
+   "https://i3.sinaimg.cn/gm/2014/0924/U7233P115DT20140924113356.jpg"
+  ],
+  [
+   "楼梯交火",
+   "https://i1.sinaimg.cn/gm/2014/0924/U7233P115DT20140924113400.jpg"
+  ],
+  [
+   "街口视角",
+   "https://i1.sinaimg.cn/gm/2014/0924/U7233P115DT20140924113404.jpg"
+  ],
+  [
+   "出口视角",
+   "https://i2.sinaimg.cn/gm/2014/0924/U7233P115DT20140924113410.jpg"
+  ],
+  [
+   "室内溅射",
+   "https://i3.sinaimg.cn/gm/2014/0924/U7233P115DT20140924113415.jpg"
+  ],
+  [
+   "血包附近",
+   "https://i3.sinaimg.cn/gm/2014/0924/U7233P115DT20140924113419.jpg"
+  ]
+ ],
+ "kit": [
+  [
+   "图 01",
+   "https://images.17173cdn.com/2014/news/2014/05/28/hy0528dcf01s.jpg"
+  ],
+  [
+   "图 02",
+   "https://images.17173cdn.com/2014/news/2014/05/28/hy0528dcf02s.jpg"
+  ],
+  [
+   "图 03",
+   "https://images.17173cdn.com/2014/news/2014/05/28/hy0528dcf03s.jpg"
+  ],
+  [
+   "图 04",
+   "https://images.17173cdn.com/2014/news/2014/05/28/hy0528dcf04s.jpg"
+  ],
+  [
+   "图 05",
+   "https://images.17173cdn.com/2014/news/2014/05/28/hy0528dcf05s.jpg"
+  ],
+  [
+   "图 06",
+   "https://images.17173cdn.com/2014/news/2014/05/28/hy0528dcf06s.jpg"
+  ],
+  [
+   "图 07",
+   "https://images.17173cdn.com/2014/news/2014/05/28/hy0528dcf07s.jpg"
+  ],
+  [
+   "图 08",
+   "https://images.17173cdn.com/2014/news/2014/05/28/hy0528dcf08s.jpg"
+  ],
+  [
+   "图 09",
+   "https://images.17173cdn.com/2014/news/2014/05/28/hy0528dcf09s.jpg"
+  ],
+  [
+   "图 10",
+   "https://images.17173cdn.com/2014/news/2014/05/28/hy0528dcf10s.jpg"
+  ],
+  [
+   "图 11",
+   "https://images.17173cdn.com/2014/news/2014/05/28/hy0528dcf11s.jpg"
+  ],
+  [
+   "图 12",
+   "https://images.17173cdn.com/2014/news/2014/05/28/hy0528dcf12s.jpg"
+  ],
+  [
+   "图 13",
+   "https://images.17173cdn.com/2014/news/2014/05/28/hy0528dcf13s.jpg"
+  ],
+  [
+   "图 14",
+   "https://images.17173cdn.com/2014/news/2014/05/28/hy0528dcf14s.jpg"
+  ]
+ ],
+ "detail": [
+  [
+   "基本信息",
+   "https://i0.sinaimg.cn/gm/2012/0306/U7233P115DT20120306114626.jpg"
+  ],
+  [
+   "表现排名",
+   "https://i1.sinaimg.cn/gm/2012/0306/U7233P115DT20120306114641.jpg"
+  ],
+  [
+   "精彩时刻",
+   "https://i0.sinaimg.cn/gm/2012/0306/U7233P115DT20120306114648.jpg"
+  ],
+  [
+   "一般成就",
+   "https://i3.sinaimg.cn/gm/2012/0306/U7233P115DT20120306114702.jpg"
+  ]
+ ],
+ "engineer": [
+  [
+   "图 01",
+   "https://images.17173cdn.com/2013/news/2013/05/16/mj0516cm01s.jpg"
+  ],
+  [
+   "图 02",
+   "https://images.17173cdn.com/2013/news/2013/05/16/mj0516cm02s.jpg"
+  ],
+  [
+   "图 03",
+   "https://images.17173cdn.com/2013/news/2013/05/16/mj0516cm03s.jpg"
+  ],
+  [
+   "图 04",
+   "https://images.17173cdn.com/2013/news/2013/05/16/mj0516cm04s.jpg"
+  ],
+  [
+   "图 05",
+   "https://images.17173cdn.com/2013/news/2013/05/16/mj0516cm05s.jpg"
+  ],
+  [
+   "图 06",
+   "https://images.17173cdn.com/2013/news/2013/05/16/mj0516cm06s.jpg"
+  ],
+  [
+   "图 07",
+   "https://images.17173cdn.com/2013/news/2013/05/16/mj0516cm07s.jpg"
+  ],
+  [
+   "图 08",
+   "https://images.17173cdn.com/2013/news/2013/05/16/mj0516cm08s.jpg"
+  ]
+ ],
+ "kill": [
+  [
+   "爆头击杀",
+   "https://i2.sinaimg.cn/gm/2011/1209/U7232P115DT20111209103407.jpg"
+  ],
+  [
+   "复仇击杀",
+   "https://i3.sinaimg.cn/gm/2011/1209/U7232P115DT20111209103345.jpg"
+  ],
+  [
+   "五连杀",
+   "https://i1.sinaimg.cn/gm/2011/1209/U7232P115DT20111209103321.jpg"
+  ],
+  [
+   "超连杀",
+   "https://i3.sinaimg.cn/gm/2011/1209/U7232P115DT20111209103255.jpg"
+  ],
+  [
+   "近身击杀",
+   "https://i2.sinaimg.cn/gm/2011/1209/U7232P115DT20111209103232.jpg"
+  ],
+  [
+   "赏金击杀",
+   "https://i2.sinaimg.cn/gm/2011/1209/U7232P115DT20111209103205.jpg"
+  ],
+  [
+   "余烬击杀",
+   "https://i0.sinaimg.cn/gm/2011/1209/U7232P115DT20111209103140.jpg"
+  ],
+  [
+   "暴击击杀",
+   "https://i3.sinaimg.cn/gm/2011/1209/U7232P115DT20111209103035.jpg"
+  ]
+ ],
+ "gun": [
+  [
+   "图 01",
+   "https://images.17173cdn.com/2015/news/2015/04/04/mj0404ag01s.jpg"
+  ],
+  [
+   "图 02",
+   "https://images.17173cdn.com/2015/news/2015/04/04/mj0404ag02s.jpg"
+  ],
+  [
+   "图 03",
+   "https://images.17173cdn.com/2015/news/2015/04/04/mj0404ag03s.jpg"
+  ],
+  [
+   "图 04",
+   "https://images.17173cdn.com/2015/news/2015/04/04/mj0404ag04s.jpg"
+  ],
+  [
+   "图 05",
+   "https://images.17173cdn.com/2015/news/2015/04/04/mj0404ag05s.jpg"
+  ],
+  [
+   "图 06",
+   "https://images.17173cdn.com/2015/news/2015/04/04/mj0404ag06s.jpg"
+  ],
+  [
+   "图 07",
+   "https://images.17173cdn.com/2015/news/2015/04/04/mj0404ag07s.jpg"
+  ],
+  [
+   "图 08",
+   "https://images.17173cdn.com/2015/news/2015/04/04/mj0404ag08s.jpg"
+  ]
+ ],
+ "machine": [
+  [
+   "图 01",
+   "https://images.17173cdn.com/2013/news/2013/06/21/mj0621cd01s.jpg"
+  ],
+  [
+   "图 02",
+   "https://images.17173cdn.com/2013/news/2013/06/21/mj0621cd02s.jpg"
+  ],
+  [
+   "图 03",
+   "https://images.17173cdn.com/2013/news/2013/06/21/mj0621cd03s.jpg"
+  ],
+  [
+   "图 04",
+   "https://images.17173cdn.com/2013/news/2013/06/21/mj0621cd04s.jpg"
+  ]
+ ],
+ "control": [
+  [
+   "图 01",
+   "https://images.17173cdn.com/2012/news/2012/01/10/y0110gg01s.jpg"
+  ],
+  [
+   "图 02",
+   "https://images.17173cdn.com/2012/news/2012/01/10/y0110gg02s.jpg"
+  ],
+  [
+   "图 03",
+   "https://images.17173cdn.com/2012/news/2012/01/10/y0110gg03s.jpg"
+  ],
+  [
+   "图 04",
+   "https://images.17173cdn.com/2012/news/2012/01/10/y0110gg04s.jpg"
+  ]
+ ],
+ "mode": [
+  [
+   "图 01",
+   "https://images.17173cdn.com/2016/news/2016/07/13/mj0713cm01s.jpg"
+  ],
+  [
+   "图 02",
+   "https://images.17173cdn.com/2016/news/2016/07/13/mj0713cm02s.jpg"
+  ],
+  [
+   "图 03",
+   "https://images.17173cdn.com/2016/news/2016/07/13/mj0713cm03s.jpg"
+  ],
+  [
+   "图 04",
+   "https://images.17173cdn.com/2016/news/2016/07/13/mj0713cm04s.jpg"
+  ]
+ ],
+ "beta": [
+  [
+   "图 01",
+   "https://images.17173cdn.com/2011/news/2011/11/01/0069_111929_00s.jpg"
+  ],
+  [
+   "图 02",
+   "https://images.17173cdn.com/2011/news/2011/11/01/0069_111929_01s.jpg"
+  ],
+  [
+   "图 03",
+   "https://images.17173cdn.com/2011/news/2011/11/01/0069_111929_02s.jpg"
+  ],
+  [
+   "图 04",
+   "https://images.17173cdn.com/2011/news/2011/11/01/0069_111929_03s.jpg"
+  ],
+  [
+   "图 05",
+   "https://images.17173cdn.com/2011/news/2011/11/01/0069_111929_04s.jpg"
+  ],
+  [
+   "图 06",
+   "https://images.17173cdn.com/2011/news/2011/11/01/0069_111929_05s.jpg"
+  ],
+  [
+   "图 07",
+   "https://images.17173cdn.com/2011/news/2011/11/01/0069_111929_06s.jpg"
+  ],
+  [
+   "图 08",
+   "https://images.17173cdn.com/2011/news/2011/11/01/0069_111929_07s.jpg"
+  ],
+  [
+   "图 09",
+   "https://images.17173cdn.com/2011/news/2011/11/01/0069_111929_08s.jpg"
+  ],
+  [
+   "图 10",
+   "https://images.17173cdn.com/2011/news/2011/11/01/0069_111929_09s.jpg"
+  ],
+  [
+   "图 11",
+   "https://images.17173cdn.com/2011/news/2011/11/01/0069_111929_10s.jpg"
+  ],
+  [
+   "图 12",
+   "https://images.17173cdn.com/2011/news/2011/11/01/0069_111929_12s.jpg"
+  ],
+  [
+   "图 13",
+   "https://images.17173cdn.com/2011/news/2011/11/01/0069_111929_11s.jpg"
+  ],
+  [
+   "图 14",
+   "https://images.17173cdn.com/2011/news/2011/11/01/0069_111929_13s.jpg"
+  ],
+  [
+   "图 15",
+   "https://images.17173cdn.com/2011/news/2011/11/01/0069_111929_14s.jpg"
+  ],
+  [
+   "图 16",
+   "https://images.17173cdn.com/2011/news/2011/11/01/0069_111929_15s.jpg"
+  ]
+ ]
+}

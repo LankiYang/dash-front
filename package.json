@@ -1,0 +1,39 @@
+{
+  "name": "dash-front",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "test": "node tools/test.mjs",
+    "portraits": "node tools/portraits.mjs && node tools/aces.mjs",
+    "test:farm": "node tools/physics-test.mjs && node tools/test-farm.mjs",
+    "maps:cards": "npm run build && node tools/map-cards.mjs && npm run build",
+    "test:squad": "node tools/test-squad.mjs",
+    "test:ui": "node tools/test-ace.mjs",
+    "test:all": "npm run build && npm run test:core && npm run test:operations && npm run test:save && npm run test:party && npm run guide && npm run test:guide",
+    "package": "npm run build && npm run guide && node tools/package.mjs",
+    "crew:export": "node tools/export-crew.mjs && node tools/export-crew-weapons.mjs && node tools/crew-studio.mjs && node tools/test-crew-studio.mjs",
+    "crew:package": "node tools/crew-sheet.mjs && node tools/package.mjs --crew",
+    "research": "node research/build.mjs",
+    "map:review": "npm run build && node tools/overhead.mjs && npm run build && node tools/radar-compare.mjs && node tools/map-compare.mjs",
+    "rivet:package": "npm run build && node tools/export-rivet.mjs && node tools/rivet-sheet.mjs && node tools/package-rivet.mjs",
+    "test:operations": "node tools/test-routes.mjs && node tools/test-farm-guide.mjs && node tools/test-career.mjs && node tools/test-objectives.mjs && node tools/test-operations.mjs && node tools/test-loadout-code.mjs && node tools/test-impact.mjs",
+    "test:party": "python3 tools/test-party.py && node tools/test-party-spawns.mjs && node tools/test-party.mjs && node tools/test-teamplay.mjs",
+    "test:core": "npm run test:ui && npm run test:farm && npm test && node tools/test-expansion.mjs && node tools/test-gallery.mjs && node tools/test-research.mjs && node tools/test-firstperson.mjs && node tools/test-rockets.mjs && node tools/test-town.mjs && node tools/radar-compare.mjs && node tools/test-map-compare.mjs && node tools/test-rivet.mjs && node tools/test-crew.mjs && node tools/test-squad.mjs",
+    "test:package": "node tools/test-package.mjs",
+    "guide": "node research/fieldguide.mjs",
+    "test:guide": "node tools/test-fieldguide.mjs",
+    "tour": "node tools/record-operations.mjs",
+    "test:save": "node tools/test-transfer.mjs && node tools/test-phone-save.mjs",
+    "test:webkit": "node tools/test-webkit.mjs"
+  },
+  "dependencies": {
+    "three": "0.180.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.12",
+    "playwright": "1.56.1",
+    "qrcode-generator": "^1.4.4"
+  }
+}

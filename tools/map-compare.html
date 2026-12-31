@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>风车小镇 · 俯视对照</title>
+<style>
+:root{color-scheme:dark;--gold:#ffd280;--dim:#a9bfd0;--ink:#0b1822;--hair:#304856}
+*{box-sizing:border-box}body{margin:0;color:#f4f7fa;background:radial-gradient(ellipse at 20% 0,#173142,transparent 70%),#0a151e;font:15px/1.6 system-ui,sans-serif;min-height:100vh}
+main{max-width:1430px;width:94%;margin:auto;padding:22px 0 32px}h1{font-size:clamp(22px,2.4vw,34px);margin:0;letter-spacing:1px;font-weight:800}
+h1 span{color:#afc7d6;font-size:.68em;font-weight:500}small{display:block;letter-spacing:.17em;color:var(--gold);font-size:11px;font-weight:750}
+header,nav,.row,footer,.bar,#time{display:flex;gap:9px;flex-wrap:wrap;align-items:center}
+header,.row{justify-content:space-between;gap:10px}header{margin-bottom:17px}nav{gap:5px}
+a{color:#a6e0ff;text-decoration:none}a:hover{text-decoration:underline}
+button,.play{font:inherit;font-size:14px;color:#d6e6ef;border:1px solid #426074;border-radius:8px;background:#193342;cursor:pointer;padding:7px 15px;font-weight:600}
+.play{background:transparent;color:var(--gold);border-color:#b59762}
+button:hover,.play:hover{background:#284756;text-decoration:none}
+button[aria-pressed=true]{color:var(--ink);background:var(--gold);border-color:var(--gold)}
+:focus-visible{outline:3px solid #88cdfd;outline-offset:2px}
+#mark{padding:3px 10px;font-size:13px;background:transparent;color:#cee4f3;border-color:transparent}
+#mark[aria-pressed=true]{color:var(--gold)}#mark:before{content:'○ ';font-size:17px}#mark[aria-pressed=true]:before{content:'◉ '}
+section{margin-top:12px;background:#071219;border-radius:13px;border:1px solid var(--hair);overflow:hidden}
+#stage{position:relative;aspect-ratio:1980/984;margin:auto;width:min(100%,max(830px,131vh));isolation:isolate;user-select:none}
+#stage.tall{aspect-ratio:1320/1880;width:min(100%,max(390px,51vh))}
+#stage.compare{touch-action:pan-y;cursor:ew-resize}
+#stage img,.layer{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+#stage img{display:block}img{user-select:none;-webkit-user-drag:none}
+#cut{position:absolute;top:0;bottom:0;width:3px;background:white;transform:translateX(-50%);box-shadow:0 0 6px #00161f}
+#cut:after{content:'‹  ›';white-space:pre;position:absolute;top:50%;width:43px;line-height:40px;font-size:21px;left:50%;transform:translate(-50%,-50%);font-weight:bold;color:white;text-align:center;border-radius:50%;border:2px solid white;background:#0c2436da}
+.pin,.flag{position:absolute;display:inline-block;background:#061623e8;padding:3px 9px;border-radius:6px;border:1px solid #ffffff60;white-space:nowrap;font-weight:650;font-size:clamp(11px,1.1vw,15px)}
+.pin{color:var(--color);transform:translate(-50%,calc(-100% - 16px));box-shadow:0 2px 7px #1225}
+.pin:after{content:'';position:absolute;left:50%;top:100%;width:2px;height:15px;background:var(--color)}
+.pin:before{content:'';position:absolute;top:calc(100% + 11px);left:calc(50% - 4px);width:8px;height:8px;background:var(--color);border:1px solid #071623;border-radius:50%}
+.flag{top:12px;left:12px}#right{left:auto;right:12px;color:var(--gold)}
+.bar{justify-content:center;background:#102431;min-height:52px;gap:15px;padding:9px 10px;font-size:14px}
+input{accent-color:var(--gold);width:min(64%,660px);margin:6px 0;cursor:pointer}
+#hint{font-weight:560;font-size:15px;color:#e4eef5;margin:12px 0}
+footer{gap:10px 22px;border-top:1px solid var(--hair);padding-top:13px;color:var(--dim);font-size:14px}footer a:after{content:' ↗';font-size:11px}
+p{color:var(--dim);font-size:14px;margin:8px 0}
+#pair{display:grid;grid-template-columns:1fr 1fr;gap:14px;width:min(100%,98vh,1050px);margin:12px auto 18px;padding:0 12px}
+figure{margin:0;text-align:center}figure img{width:100%;display:block;border-radius:8px}
+figcaption{font-weight:600;color:#e3edf4;margin-bottom:10px}#time{justify-content:center;margin:12px 0 0}
+#status{color:#ffd9a1;text-align:center;padding:7px}
+[hidden]{display:none!important}
+@media(max-width:780px){main{padding-top:13px}header{margin-bottom:12px}button,.play{font-size:13px;padding:6px 9px}nav{gap:4px}.row{gap:6px}.pin,.flag{padding:1px 5px;font-size:11px}.bar{gap:6px;font-size:12px}#pair{gap:5px;padding:0 5px}#hint{font-size:14px}#stage:not(.tall) .pin:nth-child(n+4){display:none}footer{gap:8px 15px}h1 span{display:block}small{display:none}#cut:after{font-size:16px;width:30px;line-height:28px}.flag{top:5px;left:5px}#right{right:5px}figcaption{font-size:13px}}
+</style></head>
+<body><main>
+<header><div><small>大冲锋　/　地图观察</small><h1>风车小镇 <span>俯视对照</span></h1></div><a class="play" href="./大冲锋.html">进入游戏　→</a></header>
+<div class="row"><nav aria-label="选择对照方式">
+<button data-mode="day">实机俯视</button><button data-mode="diff">前后对比</button><button data-mode="radar">录像雷达</button><button data-mode="vertical">纵向全图</button><button data-mode="night">夜景</button><button data-mode="web">攻略叠图 · 联网</button>
+</nav><button id="mark" aria-pressed="true">地标</button></div>
+<section>
+<div id="stage"><img id="focusMap" alt="当前游戏的风车小镇俯视图" draggable="false">
+<img id="cover" alt="对照图层" referrerpolicy="no-referrer" hidden>
+<div id="pins" class="layer"></div><div id="cut" hidden></div>
+<div class="flag" id="left" hidden>调整前</div><div class="flag" id="right" hidden>调整后</div>
+</div>
+<div id="status" role="status" hidden></div>
+<div id="tools" class="bar" hidden><span id="low"></span><input aria-label="调整对照位置" type="range" min="0" max="100" value="50"><span id="high"></span></div>
+<div id="radars" hidden>
+<div id="time"><button data-t="106">01:46</button><button data-t="108">01:48</button><button data-t="110">01:50</button></div>
+<div id="pair"><figure><figcaption>手机录像</figcaption><img id="sample" alt="手机录像左上角雷达"></figure><figure><figcaption>当前游戏</figcaption><img id="result" alt="当前版本同一位置的雷达"></figure></div>
+</div></section>
+<p id="hint" aria-live="polite"></p>
+<footer><b>核对原始资料</b>
+<a href="https://games.sina.com.cn/o/n/2012-03-05/1136590120.shtml">2012 年攻略</a>
+<a id="article" href="https://i3.sinaimg.cn/gm/2012/0305/U7233P115DT20120305113525.jpg">正俯视原图</a>
+<a href="https://www.bilibili.com/video/BV1HDMb6gEx9/?t=4">加载全图　00:04</a>
+<a href="https://www.bilibili.com/video/BV19nTC6AEoL/?t=9">蓝方车顶　00:09</a>
+<a href="https://www.bilibili.com/video/BV1FiUJzcEJh/?p=5&amp;t=13">喷泉上空　00:13</a>
+</footer>
+<p>横图和攻略同向。顺时针旋转 90° 后，对应游戏里的雷达方向。横图的上下边缘略有裁切，查看完整边界请切换到「纵向全图」。</p>
+<p>实机图直接取自试玩版三维场景。楼高、巷宽、蓝方部分补给和围栏转角为估算。仅「攻略叠图」和外部资料需要联网。</p>
+</main>
+<script>
+const {shots,points,measured}=/*DATA*/
+const $=s=>document.getElementById(s),buttons=[...document.querySelectorAll('[data-mode]')]
+const stage=$('stage'),cover=$('cover'),range=document.querySelector('input'),pins=$('pins')
+let mode='',labels=true,t=106
+for(const a of document.querySelectorAll('footer a')){a.target='_blank';a.rel='noopener noreferrer'}
+const desc={
+ day:'沿中间的主街看两辆基地车。蓝车更靠近中线，红车向上偏。每侧两排屋顶之间都有一条能穿行的横巷。',
+ diff:'拖动白线对比。两张实机图的镜头、比例和喷泉中心相同。观察两端的车位、后院和二楼连廊。',
+ vertical:'蓝方在上，红方在下。进入对战按 G，或点左上角小地图，可以查看道路、补给和当前位置。',
+ night:'夜景与白天使用同一套建筑、道路和碰撞。地标按钮可隐藏文字。',
+ radar:'以喷泉圆心对齐，保留原画面比例。录像中红车血包在喷泉右约 57、下约 125 像素。新版投影为右 '+measured[0]+'、下 '+measured[1]+' 像素。实机图隐藏其他队员，方便核对路口。',
+ web:'滑动调整攻略图的不透明度。以喷泉为中心对齐。原图为 550 × 272 像素，红边和左下角标识遮住了部分地形。'
+}
+function label(){
+ pins.replaceChildren()
+ if(!labels||$('mark').hidden)return
+ for(const [name,x,z,color] of points){
+  const m=document.createElement('span');m.className='pin';m.textContent=name
+  const vertical=mode==='vertical'
+  m.style.left=(50+100*(vertical?x/(76*1320/1880):(z-1.35)/(48.24*1980/984)))+'%'
+  m.style.top=(50+100*(vertical?z/76:-x/48.24))+'%'
+  m.style.setProperty('--color',color||'#ffdb8c');pins.append(m)
+ }
+}
+function sample(sec){
+ t=sec
+ for(const b of document.querySelectorAll('[data-t]'))b.setAttribute('aria-pressed',+b.dataset.t===t)
+ $('sample').src=shots['录像'+t];$('result').src=shots['实机'+t]
+}
+function adjust(){
+ const k=+range.value,split=mode==='diff'
+ cover.style.clipPath=split?'inset(0 '+(100-k)+'% 0 0)':'none'
+ cover.style.opacity=split?1:k/100
+ $('cut').style.left=k+'%'
+ $('low').textContent=split?'调整前':'实机'
+ $('high').textContent=split?'调整后':'攻略 '+k+'%'
+ $('left').hidden=!split||k<17;$('right').hidden=!split||k>83
+}
+function view(next){
+ mode=next
+ const radar=mode==='radar',web=mode==='web',split=mode==='diff'
+ for(const b of buttons)b.setAttribute('aria-pressed',b.dataset.mode===mode)
+ stage.hidden=radar;stage.className=mode==='vertical'?'tall':split?'compare':''
+ $('mark').hidden=web||split||radar;$('radars').hidden=!radar
+ $('status').hidden=true;$('tools').hidden=!split;$('cut').hidden=!split
+ $('hint').textContent=desc[mode]
+ $('focusMap').src=shots[mode]||shots.day
+ cover.onload=cover.onerror=null;cover.hidden=!split
+ range.value=50;range.setAttribute('aria-label',split?'调整前后分界线':'攻略原图不透明度')
+ if(radar)sample(t)
+ if(split)cover.src=shots.before
+ if(web){
+  $('status').hidden=false;$('status').textContent='正在从新浪读取俯视图…'
+  cover.onload=()=>{if(mode==='web'){$('status').hidden= true;cover.hidden=false;$('tools').hidden=false}}
+  cover.onerror=()=>{if(mode==='web')$('status').textContent='原站图片暂时无法加载。可点下方「正俯视原图」打开原站，或切换到离线对照。'}
+  cover.src=$('article').href
+ }
+ adjust();label()
+}
+function drag(e){
+ if(mode!=='diff')return
+ const r=stage.getBoundingClientRect()
+ range.value=(e.clientX-r.left)*100/r.width
+ adjust()
+}
+stage.onpointerdown=e=>{if(mode==='diff'){stage.setPointerCapture(e.pointerId);drag(e)}}
+stage.onpointermove=e=>{if(stage.hasPointerCapture(e.pointerId))drag(e)}
+range.oninput=adjust
+$('mark').onclick=()=>{labels=!labels;$('mark').setAttribute('aria-pressed',labels);label()}
+buttons.forEach(b=>b.onclick=()=>view(b.dataset.mode))
+document.querySelectorAll('[data-t]').forEach(b=>b.onclick=()=>sample(+b.dataset.t))
+view('day')
+</script></body></html>

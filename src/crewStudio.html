@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>大冲锋 · 模型与动作</title>
+<style>
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+:root{--ink:#0b1725;--text:#f1f5f4;--gold:#ffd381;--mid:#9fb5cb;--line:#304153}
+body{margin:0;background:var(--ink);color:var(--text);font:15px/1.6 system-ui,'PingFang SC',sans-serif;display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:auto 1fr auto;height:100dvh;overflow:hidden;user-select:none}
+header,footer,.row,nav,.group,.aside{display:flex;align-items:center}
+header,footer{padding:16px 3%;gap:14px;justify-content:space-between}
+header{border-bottom:1px solid var(--line)}
+header>div{display:flex;align-items:center;gap:23px;letter-spacing:.12em;font-weight:700}
+header b{color:#ffe4ac;display:inline-block;font-size:26px;letter-spacing:0;transform:skew(-10deg);text-shadow:1px 3px #b45232}
+nav,.group,.aside{gap:7px;justify-content:center}
+button{padding:9px 18px;color:#d0e2f1;background:#1c3046;border:1px solid #45607a77;border-radius:6px;font:inherit;font-weight:640;cursor:pointer;white-space:nowrap}
+button:hover{border-color:#94b8d8;color:white}button:focus-visible{outline:2px solid white}button[aria-pressed=true],#pause{color:var(--ink);background:var(--gold);border-color:var(--gold)}
+#kind button[aria-pressed=true]{background:#613742;color:white;border-color:#f56e69}
+#kind button:nth-child(2)[aria-pressed=true]{background:#234568;border-color:#55b9ff}
+#kind button:last-child[aria-pressed=true]{background:#215454;border-color:#65e7d3}
+main{position:relative;isolation:isolate;min-height:0;overflow:hidden;background:radial-gradient(ellipse at 50% 41%,#64889a,#264464 50%,#12233c 90%)}
+main:before{position:absolute;inset:0;content:"";background:repeating-linear-gradient(90deg,#a7ebff0b 0 1px,transparent 1px 74px),repeating-linear-gradient(0deg,#a7ebff0b 0 1px,transparent 1px 74px);mask-image:linear-gradient(transparent,#000,#0005)}
+canvas{position:absolute;inset:0;touch-action:none;cursor:grab}canvas:active{cursor:grabbing}
+aside{position:absolute;left:3.2%;top:7%;pointer-events:none}
+aside b{font-size:clamp(26px,4.2vw,74px);display:block;line-height:1.3;letter-spacing:.04em;text-shadow:0 3px 9px #0b182d55}
+aside span,aside strong{font-size:15px;color:#c3dbea;letter-spacing:.07em}aside strong{display:inline-block;color:var(--gold);border-left:4px solid var(--gold);padding-left:10px;margin-bottom:8px}
+aside div{font-size:18px;margin:15px 0 0;font-variant-numeric:tabular-nums}
+.aside{position:absolute;right:3%;top:5%;flex-direction:column}
+.aside button{font-size:14px;padding:9px 15px;width:100%;background:#101f367f}
+.aside button[aria-pressed=true]{color:var(--gold);border-color:var(--gold)}
+small{position:absolute;bottom:2%;left:50%;transform:translateX(-50%);color:#c1d4e6;white-space:nowrap;pointer-events:none}
+output{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);padding:12px 20px;background:#0b1725de;border-radius:6px;pointer-events:none}
+output:empty{display:none}
+footer{border-top:1px solid var(--line);flex-direction:column;gap:11px}
+footer nav{flex-wrap:wrap}footer nav button{padding:7px 22px}
+.row{max-width:990px;width:100%;gap:10px;justify-content:center}
+.row button{min-width:72px;padding:5px 10px}input{flex:1;min-width:56px;accent-color:var(--gold);cursor:pointer}
+time{color:#ccdeed;font-variant-numeric:tabular-nums;font-size:13px;min-width:97px;text-align:center}
+@media(max-width:960px){header,footer{padding:9px 12px}button,.aside button,footer nav button{padding:7px 11px;font-size:13px}header>div{gap:10px;letter-spacing:0}header b{font-size:20px}aside div{font-size:14px}aside span,aside strong{font-size:12px}}
+@media(max-width:750px){header>div{display:none}header{justify-content:center;gap:14px}nav,.group,.row{gap:4px}aside{top:4%}small{display:none}}
+@media(max-width:510px){header{flex-wrap:wrap;gap:5px}header nav{width:100%}header button{min-width:82px}.aside button,footer nav button,.row button{padding:6px 7px;font-size:12px;min-width:0}.row button{min-width:41px}aside strong{font-size:11px}aside b{font-size:22px}aside span,aside div{font-size:11px}aside div{margin-top:2px}time{font-size:11px;min-width:75px}}
+@media(max-height:520px){header,footer{padding:5px 10px;gap:5px}button,.aside button,footer nav button,.row button{padding:4px 9px;font-size:12px}small{display:none}aside b{font-size:23px}aside div{margin-top:2px}header>div{display:none}header{justify-content:space-around}}
+@media(max-width:400px){footer{padding-inline:6px}.row button{min-width:31px}.row{gap:3px}time{font-size:10px;min-width:69px}}
+@media(max-height:380px){.aside{gap:4px;top:3%}.aside button{padding:3px 9px}}
+@media(max-aspect-ratio:4/5){main[data-camera=face] aside span,main[data-camera=face] aside div{display:none}}
+</style>
+<header><div><b>大冲锋</b>模型与动作</div><nav id="who" aria-label="职业"></nav><nav id="kind" aria-label="队伍和武器"></nav></header>
+<main>
+<canvas aria-label="三维模型"></canvas>
+<aside><strong></strong><b></b><span></span><div></div></aside>
+<div class="aside"><button id="reset">复位</button><button id="detail">近看</button><button id="face">面部</button><button id="spin">旋转</button><button id="edges">线框</button></div>
+<small>拖动旋转　·　滚轮或双指缩放　·　右键拖动平移　·　空格暂停　·　方向键逐帧</small>
+<output>载入三维模型…</output>
+</main>
+<footer>
+<nav id="motion" aria-label="动作"></nav>
+<div class="row"><button id="pause">暂停</button><button id="prev" aria-label="上一帧">◀</button><input type="range" aria-label="动作时间" min="0" max="1" step="any" value="0"><button id="next" aria-label="下一帧">▶</button><time></time><button id="slow">1×</button></div>
+</footer>
+<!--studio-->
+</html>

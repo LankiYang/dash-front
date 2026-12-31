@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no,viewport-fit=cover"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="theme-color" content="#121c27"><title>大冲锋 · 战场备战</title>
+<style>
+@font-face{font-family:ChargeWings;src:url("__ACE_TYPE__") format("truetype");font-display:swap}
+*{box-sizing:border-box;touch-action:none;-webkit-tap-highlight-color:transparent;user-select:none;-webkit-user-select:none}
+html,body{height:100%;margin:0;overflow:hidden;background:#090f16;color:white;font:16px "PingFang SC","Microsoft Yahei",sans-serif}
+#stage{position:fixed;inset:0;overflow:hidden}
+canvas{position:absolute;display:block;width:100%;height:100%;inset:0}
+#screen{z-index:2}
+#intro{position:fixed;inset:0;display:grid;place-content:center;text-align:center;background:radial-gradient(ellipse at bottom,#295677,#14233e);z-index:8;gap:16px}
+#intro img{width:min(68vw,66vh,540px)}#intro small{letter-spacing:.2em;font-weight:bold;color:#fff3ce}
+#intro::after{content:"";height:5px;border-radius:9px;background:repeating-linear-gradient(120deg,#ffc43b 0 14px,#ee7432 14px 19px);width:52%;margin:auto}
+</style></head>
+<body><main id="stage"><canvas id="view"></canvas><canvas id="screen"></canvas></main>
+<div id="intro"><img alt="大冲锋" src="__ACE_LOGO__"><small id="status">正在装配战场</small></div>
+<script>window.addEventListener("error",e=>{document.getElementById("status").textContent=e.message})</script>
+<!--game--></body></html>

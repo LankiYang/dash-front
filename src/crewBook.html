@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>大冲锋 · 七职业作战手册</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#112a3d;--cream:#fff3d5;--gold:#ffd273;--snow:#b2dce8;--line:#325268;--tint:#84d3df}
+body{color:var(--cream);background:#091a29;margin:0;font:16px/1.65 system-ui,'PingFang SC',sans-serif}
+main,header{max-width:1200px;width:94%;margin:auto}
+header,nav,.links,.stats,.intro{display:flex;align-items:center}
+header{justify-content:space-between;padding:25px 0;border-bottom:1px solid var(--line)}
+header b{font-size:28px;letter-spacing:.02em;color:var(--gold);display:inline-block;transform:skew(-10deg);text-shadow:0 3px #963a22;margin-right:23px}
+header span{font-weight:700;letter-spacing:.14em}a{color:var(--snow);text-underline-offset:5px}
+nav{gap:9px;margin:21px 0;display:grid;grid-template-columns:repeat(7,1fr)}
+button{font:inherit;cursor:pointer;color:#bdd3db;display:flex;align-items:center;gap:3px;background:#122e43;border:1px solid var(--line);padding:0 10px 0 0;border-radius:6px;font-weight:700;justify-content:center}
+button img{width:46%;aspect-ratio:1;object-fit:cover;max-height:72px;mask-image:linear-gradient(black 76%,transparent)}
+button[aria-pressed=true]{background:#653a2a;border-color:var(--gold);color:var(--gold);box-shadow:inset 0 -3px var(--gold)}
+button:hover{background:#245772}a:focus-visible,button:focus-visible{outline:3px solid #fff}
+article{background:linear-gradient(114deg,#153a50,#102840);border:1px solid var(--line);border-radius:11px;display:grid;grid-template-columns:43% 1fr;overflow:hidden}
+figure{margin:0;position:relative;isolation:isolate;display:grid;place-items:center;overflow:hidden;background:repeating-linear-gradient(-60deg,#ffffff05 0 10px,transparent 10px 90px),radial-gradient(ellipse at 36% 39%,#738e98,#375569 40%,#19394e 77%)}
+figure:after{content:'';position:absolute;inset:0;background:linear-gradient(transparent 65%,#091c2efa 98%);pointer-events:none}
+#portrait{width:130%;position:absolute;bottom:4%;height:94%;object-fit:contain;filter:drop-shadow(0 9px 12px #0918266b)}
+figure small,figcaption{position:absolute;left:7%;z-index:1;font-size:14px;letter-spacing:.12em;color:white}
+figure small{top:6%;font-weight:800;padding:4px 11px;border-left:3px solid var(--gold);background:#081c30bd}
+figcaption{bottom:6%;font-size:21px;font-weight:bold}
+section{padding:30px 6%}
+.intro{gap:17px}h1,h2,p{margin:0}h1{font-size:38px;line-height:1.45;letter-spacing:.04em}
+#position{letter-spacing:.1em;font-weight:bold;color:var(--gold)}
+.stats{gap:10px 6%;border-block:1px solid var(--line);margin:16px auto;padding:12px 0;flex-wrap:wrap}
+.stats span{font-size:13px;color:var(--snow)}strong{display:block;color:white;font-size:19px}
+#brief{color:#edf5f1;min-height:5em}#skill{color:var(--gold);margin:13px 0 21px;font-size:15px;min-height:3em}
+.links{gap:12px}.links a{border:1px solid #69899c;padding:9px 24px;text-decoration:none;border-radius:6px;color:#fff;font-weight:700}.links a:first-child{background:var(--gold);color:#172735;border-color:var(--gold)}
+.links a:hover{filter:brightness(115%)}
+section+section{padding:0}aside{margin:30px 0 50px}aside p{margin:8px 0;color:#bdd0df;font-size:15px}h2{font-size:22px}
+.scroll{overflow:auto}table{margin:16px auto;border-collapse:collapse;width:100%;min-width:715px;text-align:left;font-variant-numeric:tabular-nums}td,th{border-bottom:1px solid var(--line);padding:9px 13px}td{color:#ccdfec}th{font-size:14px;color:#99c8dc;background:#142f43}tr.focus td{background:#1a3d51;color:var(--gold)}td:last-child{text-align:right}th:last-child{text-align:right}
+@media(max-width:980px){button{padding:6px;font-size:14px}button img{display:none}article{grid-template-columns:39% 1fr}section{padding:21px}#portrait{width:151%;bottom:1%}.stats{gap:8px 4%}.stats strong{font-size:16px}}
+@media(max-width:750px){header{padding:14px 0}header span{font-size:13px}header b{font-size:22px;margin-right:10px}header a{font-size:13px}article{display:block}nav{grid-template-columns:repeat(4,1fr);gap:6px;margin:14px 0}figure{height:240px}#portrait{height:118%;bottom:-19%}h1{font-size:28px}figcaption{font-size:18px}figure small{font-size:12px;left:5%}section{padding:19px}#brief,#skill{min-height:0}.links a{padding:8px 14px}aside{margin-top:21px}.stats{display:grid;grid-template-columns:1fr 1fr}.links{font-size:14px}}
+@font-face{font-family:ChargeWings;src:url('__ACE_TYPE__') format('truetype');font-display:swap;font-weight:100 900}
+article h1, .intro h1, nav button, #number{font-family:ChargeWings,"PingFang SC","Microsoft YaHei",sans-serif;font-synthesis:none}
+</style>
+<header><span><img style="width:clamp(78px,9vw,116px);vertical-align:middle;margin-right:10px" alt="大冲锋" src="__ACE_LOGO__">七职业作战手册</span><a href="大冲锋.html#crew">打开选人界面 ↗</a></header>
+<main>
+<nav aria-label="职业"></nav>
+<article>
+ <figure><small id="number"></small><img id="portrait" alt=""><figcaption></figcaption></figure>
+ <section aria-live="polite">
+  <div class="intro"><h1></h1><span id="position"></span></div>
+  <div class="stats"><span>主武器<strong id="gun"></strong></span><span>弹匣 / 备弹<strong id="ammo"></strong></span><span>生命<strong id="hp"></strong></span><span>移速<strong id="speed"></strong></span></div>
+  <p id="brief"></p><p id="skill"></p>
+  <div class="links"><a id="play">进入备战  ▶</a><a id="model">旋转看模型</a></div>
+ </section>
+</article>
+<aside>
+ <h2>从案例到试玩</h2>
+ <p>表中历史生命值来自研究包引用的 2011 年 11 月 1 日封测记录。试玩采用本地设定，火箭兵的 235 点生命沿用手机实录。选人和主武器数据直接取自本版游戏。</p>
+ <div class="scroll"><table><thead><tr><th>职业</th><th>封测生命</th><th>试玩生命</th><th>主武器</th><th>鼠标右键</th><th>充能技 E</th><th>装填时间</th></tr></thead><tbody></tbody></table></div>
+ <p>按 C 打开职业页，用数字 1 到 7 选人，回车确认。局内预选会在下次复活时生效。按 2 切换共用霰弹枪，按 3 切换消防斧。七个职业持主武器时都能按 T 切换越肩视角，贴墙、开镜或切换副武器时会暂时回到第一人称。手机在备战或暂停页切换视角。</p>
+ <p>《FC_游戏设计案例研究包》的职业、武器、系统、数值证据、来源校验五张表分别用于核对定位、装备、界面和数据范围。包内每个职业只有第一人称和第三人称各一段待机样本，医疗兵缺少对应骨骼。表中的动作文件数是清单统计。三位新角色的造型、动作与武器均为本地制作。</p>
+ <p>15 个武器案例和 16 个系统案例覆盖多个版本。当前保留共用副武器，工程兵使用补给站，熟练度只影响展示。战斗数值、技能和结算规则为试玩设计。对战为离线 5 对 5，机器人沿用前四个职业。商城、强化、联网和其他模式未接入。</p>
+ <p><a href="大冲锋-调研图鉴.html#classes">打开历史资料与人物出处</a></p>
+</aside>
+</main>
+<script>
+const [roles,kits,portraits]=/*CREW*/
+const bios=[
+ ['范围火力','消防救援装','把第一发打向敌人脚下，让溅射覆盖退路。标准火箭筒直飞触爆，右键可在飞行途中引爆。选人时也能改用暴怒战将，8 发装填，40 发备弹，最多同时附着六枚。','发射强力火箭弹。'],
+ ['持续压制','铆叔 · 港口机械师','从掩体后按住右键预热。转速升满再开火，枪管会保持旋转。留意弹鼓余量，换弹前先撤回掩体。','获得可吸收 110 点伤害的护甲。'],
+ ['机动突进','通讯耳麦 · 战术短袖','移动接近侧巷，按住右键缩小视野。松开移动再分段点射，持续扫射和跑动都会增加散布。','疾行持续 6 秒，移动速度提高 35%。'],
+ ['治疗支援','白色护士帽 · 发条弩枪','左键发射弩箭。瞄准 15 米内受伤的队友并按住右键持续治疗。队友在受治疗后短时间内击败敌人，你也有机会获得助攻。','为 9 米内的自己和可见队友各恢复最多 72 点生命。'],
+ ['远距狙杀','白隼 · 雪线射手','按住右键，等瞄镜内的蓄力条填满再开火。正常蓄力约需 1.2 秒，开镜时可以移动。收镜、开火或换弹都会清空进度。','接下来 6 秒蓄力速度翻倍。'],
+ ['近身控场','炉岩 · 消防队员','按住左键向前喷火，近身时可同时点燃多名敌人。右键放出气浪，推开近处敌人并扑灭火焰。气浪冷却 2 秒，隔墙无效。','立即熄灭身上的火焰，6 秒内减伤 42% 并免疫点燃。'],
+ ['阵地补给','扳手 · 维修技师','看向身前的平地，预览圈变绿后按右键部署。补给站持续 18 秒，每秒为 4 米内的友方恢复 12 点生命，并为玩家补充备弹。墙体会阻断补给。','强化现有补给站，或立即在有效位置架设一座。8 秒内半径扩大到 6 米，补给频率翻倍。']
+]
+const get=id=>document.querySelector(id)
+const old=[230,330,200,'未核实',170,180,'未核实']
+roles.forEach((name,i)=>{
+ const b=document.createElement('button')
+ b.innerHTML='<img alt="" src="'+portraits[i]+'">'+name
+ b.onclick=()=>{location.hash='role'+i}
+ get('nav').append(b)
+ const q=kits[i],row=get('tbody').insertRow()
+ for(const x of [name,old[i],q.hp,q.name,q.alt,q.special,q.reload+' 秒'])row.insertCell().textContent=x
+})
+function show(){
+ const i=/^#role[0-6]$/.test(location.hash)?+location.hash.at(-1):4
+ const [job,bio,brief,skill]=bios[i],k=kits[i]
+ get('#portrait').src=portraits[i];get('#portrait').alt=roles[i]
+ get('#play').href='大冲锋.html#role'+i;get('#model').href='角色鉴赏.html#role'+i
+ for(const [id,text] of Object.entries({'#number':'0'+(i+1)+'  /  07',figcaption:bio,h1:roles[i],'#position':job,'#gun':k.name,'#ammo':k.mag+' / '+k.reserve,'#hp':k.hp,'#speed':k.speed.toFixed(2),'#brief':brief,'#skill':'E   '+k.special+'　'+skill}))get(id).textContent=text
+ document.querySelectorAll('nav button').forEach((b,j)=>b.setAttribute('aria-pressed',i===j))
+ document.querySelectorAll('tbody tr').forEach((tr,j)=>tr.classList.toggle('focus',i===j))
+}
+addEventListener('hashchange',show);show()
+</script>
+</html>

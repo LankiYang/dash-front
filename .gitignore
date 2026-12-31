@@ -1,0 +1,43 @@
+node_modules/
+.review/
+.DS_Store
+
+# Local work, developer settings and caches
+.env
+.env.*
+*.log
+__pycache__/
+*.py[cod]
+/参考资料/
+/声音设计/
+/art/impact/takeoff.mp3
+
+# Standalone exports and recordings live outside the playable project
+/*.zip
+/*.mp4
+/*-角色资产/
+/七职业-新增角色资产/
+/飞翼美术包/
+/铆叔-武器与手套对比.jpg
+/铆叔-角色展示.jpg
+/铆叔-建模对照.html
+/第一人称动作对比.html
+
+# Keep only the inputs required to build the offline manuals and comparison pages
+/qa/*
+!/qa/作战大厅.jpg
+!/qa/俯视校准前横向.jpg
+!/qa/录像雷达106.png
+!/qa/录像雷达108.png
+!/qa/录像雷达110.png
+!/qa/手机-双车竞速.jpg
+!/qa/手机-同网房间.jpg
+!/qa/手机-存档比对.jpg
+!/qa/手机-护送引导.jpg
+!/qa/手机-拆除装置.jpg
+!/qa/手机-拦截引导.jpg
+!/qa/手机-机甲来袭.jpg
+!/qa/手机-武器工坊.jpg
+!/qa/手机-沙海撤离.jpg
+!/qa/手机-配装预览.jpg
+!/qa/角色鉴赏.png

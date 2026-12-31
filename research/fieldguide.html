@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0a192d">
+<title>大冲锋 · 地图、大厅与配装手册</title>
+<style>
+@font-face{font-family:Wings;src:url("[[font]]") format("truetype");font-display:swap}
+*{box-sizing:border-box}
+:root{color-scheme:dark;--red:#ff7445;--gold:#ffce55;--cream:#fff3d1;--cyan:#74efdb;--ink:#0b1930;--steel:#91accc;--wire:#344c6b}
+body{background:#091628;color:#e1eaf3;margin:0;font:16px/1.68 "PingFang SC","Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+a{color:#9edaff;text-underline-offset:4px;text-decoration-thickness:1px}a:hover,a:focus{color:var(--gold)}
+img{max-width:100%;display:block}
+.inside>*,.stack>*,.cards>*,.photos>*,.plan>*,.sources>*,.build>*,figure,.scroller{min-width:0}
+.scroller,.zoom{max-width:100%}
+h1,h2,h3,p,figure{margin:0}h1,h2,h3{line-height:1.18;color:var(--cream)}.wings,h1,h2,.arena h3,.role span{font-family:Wings,"PingFang SC",sans-serif;font-weight:400}
+button,input,select{font:inherit;color:inherit}button{cursor:pointer;border:0;padding:0;background:none}
+button,input,select,a{touch-action:manipulation}button:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+main,nav>div,.inside,footer{max-width:1264px;margin:auto;padding-inline:40px}
+nav{position:sticky;z-index:4;top:0;background:#091628f5;border-bottom:1px solid var(--wire);backdrop-filter:blur(12px)}
+nav>div{display:flex;align-items:center;gap:25px;height:69px;overflow:auto;scrollbar-width:thin}
+nav img{height:50px;width:120px;object-fit:contain}nav a{color:#d2e4f4;font-size:15px;text-decoration:none;white-space:nowrap;font-weight:720}nav a:first-child{margin-right:auto;flex:none}
+nav a[aria-current]{color:var(--gold);border-bottom:2px solid var(--gold)}
+.hero{background:radial-gradient(ellipse at 80% 0%,#355d7f 0%,transparent 62%),linear-gradient(100deg,#0e2545,#192d50);position:relative;isolation:isolate;overflow:hidden}
+.hero:before{position:absolute;content:"";inset:0;z-index:-1;background:radial-gradient(#a8c2ee29 1px,transparent 1.5px) 0 0/9px 9px;mask-image:linear-gradient(to right,#000,transparent 75%)}
+.hero .inside{display:grid;grid-template-columns: .91fr 1.12fr;gap:5.5%;align-items:center;padding-block:65px 56px}
+.hero .visual{border:2px solid var(--gold);transform:rotate(1.35deg);border-radius:22px 6px 18px 7px;overflow:hidden;box-shadow:0 6px 0 2px #071320aa,0 0 0 6px #0a1c36;display:block}
+.visual img{width:100%;transition:transform .22s}.visual:hover img,.aerial:hover img,.zoom:hover img{transform:scale(1.035)}
+.eyebrow,.tag{letter-spacing:.1em;font-size:13px;font-weight:780;color:var(--gold)}
+h1{font-size:clamp(43px,5.8vw,73px);padding-top:17px;margin-left:-3px;letter-spacing:.02em;text-shadow:0 4px #101a33}h1 em{color:var(--gold);font-style:normal;display:block}
+.intro{font-size:17px;margin:21px 0;color:#e1eafa;max-width:33em}
+.actions{display:flex;gap:12px;flex-wrap:wrap;align-items:center}.play{text-decoration:none;font-weight:720;color:var(--cyan);white-space:nowrap}.play span{font-weight:400;font-size:.85em}
+.call{color:#142444;background:linear-gradient(170deg,#ffe180,#ffbc2d);padding:11px 23px 11px 21px;display:inline-flex;gap:14px;align-items:center;clip-path:polygon(6% 3%,100% 0,94% 86%,85% 99%,0 100%);font-weight:850}
+.call:hover,.call:focus-visible{background:#fff3cd;color:var(--ink)}
+.actions .call+.call{background:#294769;color:white}.actions .call+.call:hover{background:#46678b}
+.facts{background:#10253f;border-block:1px solid #2f4966}.facts .inside{display:grid;grid-template-columns:repeat(4,1fr);padding-block:20px}
+.facts span{display:flex;align-items:center;justify-content:center;gap:16px;font-size:15px;color:#d2e8f8;border-right:1px dashed #416285}.facts span:last-child{border:none}
+.facts b{font:36px/1.2 Wings,sans-serif;letter-spacing:.02em;color:var(--gold)}
+section{padding:55px 0 64px;scroll-margin-top:64px}section+section{border-top:1px solid var(--wire)}
+h2{font-size:clamp(30px,3.9vw,45px);margin:9px 0 21px}h3{font-size:24px;margin:9px 0 12px}
+.lead{max-width:57em;margin-bottom:27px;color:#c5d4e8}small{color:#a4c1dc;font-size:14px;line-height:1.6}
+.stack{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:36px}.stack img,.zoom{border-radius:19px 7px 17px 6px}
+.zoom{overflow:hidden;display:block;background:#203858;box-shadow:0 0 0 1px var(--wire)}
+.zoom img,.aerial img{width:100%;transition:transform .2s}figcaption{margin-top:11px;color:var(--steel);font-size:15px}
+ol{list-style:none;counter-reset:point;padding:0;margin:0}ol li{counter-increment:point;position:relative;padding:13px 0 16px 55px;border-top:1px dashed var(--wire)}
+ol li:before{position:absolute;top:13px;left:0;content:counter(point,decimal-leading-zero);color:var(--gold);font:22px Wings,sans-serif}
+ol strong{color:var(--cream);font-size:18px}ol p{font-size:15px;margin-top:4px;color:#b6cbe4}kbd{padding:2px 6px;border-radius:5px;background:#263f60;box-shadow:0 2px #091221;font:700 .95em ui-monospace,monospace;color:#fff4cc}
+.cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:15px;margin-bottom:24px}
+.arena{display:flex;flex-direction:column;background:#142944;border:1px solid var(--wire);border-radius:22px 6px 19px 8px;overflow:hidden}
+.arena .aerial{position:relative;overflow:hidden;width:100%;flex:none}.aerial span{position:absolute;bottom:10px;right:10px;color:white;background:#0a1a35db;border:1px solid #c5d7e35c;padding:4px 13px;border-radius:18px;font-size:13px}
+.arena .aerial img{aspect-ratio:1.7;object-fit:cover}.arena>div{padding:18px;display:flex;flex:1;flex-direction:column}.arena small{font-size:13px}
+.arena p{font-size:15px;color:#c2d2e3;margin-bottom:16px;flex:1}.arena a{font-size:15px}
+.scroller{overflow:auto;max-height:76vh;overscroll-behavior-x:contain;border:1px solid var(--wire);border-radius:15px 5px;background:#10213a}
+table{border-collapse:separate;border-spacing:0;width:100%;text-align:left;font-size:15px;line-height:1.55}
+th,td{padding:14px;vertical-align:top;border-bottom:1px solid #2a4161}th{color:#fff2c8;font-weight:740}
+thead th{background:#203a59;color:#d8e9fa;font-size:14px;position:sticky;top:0;z-index:1;white-space:nowrap}
+tr:last-child>td,tr:last-child>th{border-bottom:0}tbody tr:hover{background:#1a3655}
+#matrix{min-width:915px}#matrix :is(th,td):is(:nth-child(2),:nth-child(3),:nth-child(4),:nth-child(5),:nth-child(6)){text-align:center;width:78px;padding-inline:6px}
+#matrix td:nth-child(7){min-width:150px;color:var(--cream)}#matrix .lan{color:#a8e2fc;font-size:14px}
+.on{color:var(--gold)}.off{color:#6f849b}
+.hint{font-size:14px;color:#a1b8d5;margin:13px 0 22px}.photos{margin-top:33px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 18px}
+.roles{display:flex;gap:10px;padding:4px 4px 13px;overflow:auto;scrollbar-width:thin}
+.role{flex:1 0 110px;min-width:0;display:flex;flex-direction:column;align-items:center;background:#162b49;border:1px solid #416185;border-radius:16px 6px 10px 6px;overflow:hidden;gap:12px;padding-bottom:13px;color:#d1e3fa}
+.role img{height:96px;width:100%;object-fit:cover;object-position:center 16%;background:linear-gradient(130deg,#2e547c,#163051)}
+.role[aria-pressed="true"]{border-color:var(--gold);background:#eabe51;color:#142440;box-shadow:0 0 0 2px #ffdd8199}
+.role:hover{border-color:var(--cyan)}.role span{font-size:18px}
+.plan{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:40px;background:linear-gradient(120deg,#1d3d5e,#142643);border:1px solid #355779;padding:26px 30px;border-radius:18px 6px 18px 6px;margin:5px 0 14px}
+[hidden]{display:none!important}.plan h3{font-size:25px;color:var(--gold)}.plan p{margin-bottom:21px}.pass{font:800 21px ui-monospace,monospace;color:var(--cyan);margin-right:22px;display:inline-block;letter-spacing:.1em;user-select:all}
+.gear{display:flex;gap:8px;flex-wrap:wrap}.gear span{padding:6px 9px;border:1px solid #53739c;background:#112444;border-radius:7px;font-size:14px;font-weight:670}.gear span:last-child{color:var(--gold)}
+.stats{display:grid;grid-template-columns:repeat(5,1fr);gap:7px;margin-top:23px}
+.stats span{display:flex;flex-direction:column}.stats b{font-size:clamp(16px,2vw,23px);color:var(--cream);white-space:nowrap}
+.build{margin-top:35px;grid-template-columns:1fr 1.15fr}.build p{margin-bottom:12px}.build table{min-width:480px}
+.tools{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin:18px 0 12px}
+input,select,.tools button,dialog button{background:#142a48;border:1px solid #537499;border-radius:10px 4px;padding:9px 15px;min-width:0;max-width:100%}
+input{flex:1;min-width:196px}input::placeholder{color:#93abc6}output{color:var(--cyan);font-weight:700}
+#systems table,#levels table{min-width:860px}#systems td:last-child{width:44%}#systems th{min-width:171px}#systems strong{display:block;margin:5px 0}
+#systems td:nth-child(2){width:39%}.status{font-size:13px;display:inline-block;border-radius:5px;padding:2px 8px}
+.s0{background:#174d53;color:#91ffee}.s1{background:#534838;color:#ffd777}.s2{background:#2b405c;color:#c4d7e8}
+code{display:inline-block;border-radius:4px;margin:1px 4px 4px 0;background:#1c3654;color:#cef0ff;padding:3px 7px;font:13px/1.5 ui-monospace,monospace;overflow-wrap:anywhere}
+.filename,#levels td:nth-child(n+4){font-size:13px}.filename{margin-bottom:9px}
+#levels td:first-child{color:#91a8c3}#levels td:last-child{width:36%}#levels summary{cursor:pointer}details{color:#b5cae1}.bars{display:grid;grid-template-columns:repeat(4,1fr);gap:7px 21px;margin:26px 0}
+.bars button{display:flex;gap:9px;align-items:center;font-size:13px}.bars code{min-width:53px;margin:0}.bars i{height:7px;flex:1;background:linear-gradient(to right,#66dad9 var(--v),#1a3352 var(--v));border-radius:4px}.bars button[aria-pressed=true] i,.bars button:hover i{background:linear-gradient(to right,#ffbc33 var(--v),#314a65 var(--v))}
+.bars b{width:2em;color:#ffd160}.sources{display:grid;grid-template-columns:repeat(2,1fr);gap:24px;padding:0;list-style:none}.sources li{border-top:1px dashed var(--wire);padding:14px 0 0}.sources p{color:#bbcee4;font-size:15px;margin-top:5px}
+footer{display:flex;gap:16px 24px;flex-wrap:wrap;padding-block:34px 56px;border-top:1px solid var(--wire);font-size:14px}
+dialog{padding:6px;max-width:97vw;max-height:96vh;background:#081326;border-radius:18px;border:1px solid #719fbe}
+dialog::backdrop{background:#030a16e8}#detail img{max-height:84vh;object-fit:contain;margin:auto;border-radius:13px}#detail button{display:block;margin:5px auto 0;padding:6px 36px}
+@media(max-width:940px){main,nav>div,.inside,footer{padding-inline:25px}nav>div{gap:20px}.cards,.photos{grid-template-columns:repeat(2,1fr)}.stack,.hero .inside,.plan{grid-template-columns:1fr;gap:24px}.visual{width:min(90%,660px);margin:10px auto}.hero h1 em{display:inline;margin-left:14px}.facts span{flex-direction:column;gap:4px}.hero .inside{padding-block:34px}.role{min-width:112px}.bars{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:610px){main,nav>div,.inside,footer{padding-inline:17px}nav>div{height:54px;gap:8px;justify-content:space-between;padding-inline:10px}nav a:first-child{display:none}nav a{font-size:clamp(11px,3vw,14px)}.hero h1{font-size:clamp(26px,8vw,47px)}.hero h1 em{margin-left:.08em}.intro{font-size:15px}.actions{gap:7px}.actions .call{font-size:14px;padding:10px 17px}.sources,.cards,.photos{grid-template-columns:1fr}.facts .inside{padding-inline:8px}.facts span{font-size:12px}.facts b{font-size:27px}section{padding:34px 0 42px;scroll-margin-top:52px}.arena{display:grid;grid-template-columns:32% 1fr}.arena>div{padding:12px}.arena h3{font-size:21px}.arena p{font-size:14px}.arena small{font-size:12px}.aerial span{right:4px;bottom:8px;left:4px;font-size:12px;padding:4px 2px}.arena .aerial img{position:absolute;inset:0;height:100%}.plan{padding:18px 14px;gap:17px}.plan .call{font-size:14px;padding:9px 14px;gap:5px}.pass{font-size:18px;margin:6px 12px 6px 0}.tools{gap:8px}.tools input{flex:1 1 100%}.tools select,.tools button{padding:8px 10px;font-size:14px}ol li{padding-left:42px}.bars{grid-template-columns:repeat(2,1fr)}.visual{width:96%}.role{flex-basis:98px;min-width:98px}.role img{height:80px}.role span{font-size:16px}#matrix th:first-child,#systems th:first-child{position:sticky;left:0;background:#152c48;max-width:130px;min-width:auto}#matrix thead th:first-child,#systems thead th:first-child{z-index:2}#systems th:first-child{min-width:125px}td,th{padding:11px}h2{font-size:29px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<nav aria-label="手册章节"><div>
+<a href="#top"><img src="[[logo]]" alt="大冲锋"></a>
+<a href="#play">开一局</a><a href="#arenas">地图与模式</a><a href="#kits">七职业配装</a><a href="#systems">系统核对</a><a href="#levels">关卡索引</a><a href="#sources">资料</a>
+</div></nav>
+<header class="hero" id="top"><div class="inside">
+<div><div class="eyebrow">前线手册　 /　 游戏实测与仓库研读</div>
+<h1>作战大厅<em>地图与配装</em></h1>
+<p class="intro">先挑一张地图，给喜欢的职业配一套武器。手册里的试玩入口会打开本地游戏，仓库里的关卡记录可以单独检索。</p>
+<div class="actions"><a href="../大冲锋.html#room" class="play call">选择房规 <span>↗</span></a><a href="#kits" class="play call">试用配装 <span>↓</span></a></div></div>
+<button class="visual zoom" aria-label="放大作战大厅"><img alt="当前版本的作战大厅" src="[[cover]]"></button>
+</div></header>
+<div class="facts"><div class="inside"><span><b>[[maps]]</b>可玩地图</span><span><b>[[modeCount]]</b>单机模式</span><span><b>[[pairs]]</b>地图与模式组合</span><span><b>[[kitCount]]</b>可选职业</span></div></div>
+<main>
+<section id="play">
+<div class="eyebrow">01　/　开一局</div><h2>作战房间</h2>
+<div class="stack">
+<ol>
+<li><strong>一个人打</strong><p>打开<a href="../大冲锋.html">大冲锋.html</a>，点「作战房间」或按 <kbd>R</kbd>。第一次可选金色农场、双车竞速、1 回合、休闲。围在红车边护送，别让蓝队靠近。</p></li>
+<li><strong>先配装再试枪</strong><p>大厅按 <kbd>L</kbd> 进<a href="../大冲锋.html#locker">背包</a>。改好后可以进场试射，回到背包再决定是否保存。进入正式对局后，变更将在下次出生时生效。</p></li>
+<li><strong>和同一 Wi-Fi 下的朋友打</strong><p>在 Mac 上运行「同网联机.command」，在本机加入并请朋友扫码。红蓝各 1 至 5 人，首个加入者选地图和规则，其他人准备后由房主开局。请保持启动窗口打开。</p></li>
+</ol>
+<figure><button class="zoom" aria-label="放大同网房间"><img alt="同网联机准备界面" src="[[room]]"></button><figcaption>同网对战支持团队竞技、近战交锋、占点争夺，每局最多 10 分钟。「手机扫码试玩.command」让每人各自进入人机局。</figcaption></figure>
+</div>
+<p class="hint">移动用 WASD，空格跳跃，左键开火，右键用副功能，1 / 2 / 3 切枪，R 装填，E 用技能或长按交互。C 换职业，G 看战术地图，地图内按 V 切换俯视图，T 切换主武器视角，P 打开菜单。联机菜单不会暂停比赛。</p>
+</section>
+<section id="arenas">
+<div class="eyebrow">02　/　可玩内容</div><h2>地图与模式</h2>
+<p class="lead">点图查看游戏内的俯视图。每张地图都能切换白天和夜间。选择专属玩法时，房间会自动切换到对应地图。</p>
+<div class="cards">[[mapBox]]</div>
+<div class="scroller" tabindex="0" aria-label="可用房规"><table id="matrix"><thead><tr><th>模式入口</th>[[mapLabels]]<th>同网</th><th>单机设置</th><th>怎么玩</th></tr></thead><tbody>[[matrix]]</tbody></table></div>
+<p class="hint">金色圆点表示可选。回合数是整场上限，领先到对手无法追平就会提前结束。训练时长与撤离前的坚守时长可单独调整。下方画面取自游戏内测试，部分人物位置和倒计时由测试程序安排。</p>
+<p class="hint"><strong>金色农场的第一局</strong>　选双车竞速，出车后沿青色箭头接近红车。按 G 或点左上角小地图，点右下方的「路线」可依次切换护送、拦截和关闭。红蓝实线是车轨，青色虚线是前往目标的步行路线。转弯提示只指路，朝向与移动由你操作。</p>
+<div class="photos">[[photos]]</div>
+</section>
+<section id="kits">
+<div class="eyebrow">03　/　七套入门方案</div><h2>背包配装</h2>
+<p class="lead">选职业看搭配。点「在背包中预览」会把方案填入该职业尚未启用的 A 或 B 栏，只有点击「确认装备」才会保存。也可以在另一台设备的背包里点「配装码」，输入同一组字符。</p>
+<div class="roles" role="group" aria-label="选择职业">[[kitButtons]]</div>
+[[kitCards]]
+<p class="hint">属性按零星主武器和六件内衬计算，已强化的武器会保留本机星级。配装码只描述选择，不转移物品。未解锁项会回到基础配置。<a href="七职业入门配装.csv">下载七套方案</a></p>
+<div class="stack build">
+<div><h3>先强化，再嵌入</h3><p>在<a href="../大冲锋.html#missions">任务</a>里首次签到得 2 个零件。去<a href="../大冲锋.html#bench">工坊</a>选武器，三星依次消耗 2、4、6 个零件。每星增加 4% 备弹，缩短 2% 装填时间。一星起可选择携行扣、轻质环或回位簧。</p>
+<p>零件在强化时直接消耗，同一职业的同款武器共享星级。嵌入件和内衬分别随 A、B 方案保存。内衬可以混搭，凑齐六件后，单件、四件和六件效果叠加。</p></div>
+<div><div class="scroller"><table><thead><tr><th>内衬</th><th>每件</th><th>四件追加</th><th>六件追加</th></tr></thead><tbody>[[familiesInfo]]</tbody></table></div>
+<p class="hint">正式单机赛胜利得 3 个零件，其余完整结算得 2 个。还有 [[jobCount]] 项累计任务和 [[goods]] 种补给券兑换品。训练与同网友谊赛不计奖励。所有数值为本地版本设计。</p><p class="hint">换设备请在大厅进入<a href="../大冲锋.html#report" target="_blank" rel="noopener">战报 → 生涯存档</a>。导出的 JSON 文件包括 14 套已保存配装、星级、库存和生涯。在另一台设备选择文件，比对进度后再替换。最近一次替换前的进度可从「查看上一份」恢复。</p></div>
+</div>
+</section>
+<section id="systems">
+<div class="eyebrow">04　/　仓库研读</div><h2>大厅与游戏系统</h2>
+<p class="lead">按固定版本 <a href="[[repo]]/tree/[[revision]]" target="_blank" rel="noopener">[[short]] ↗</a> 的目录清点了 [[total]] 个文件。抽查 [[headers]] 份 Lua 5.1 编译文件的名称与路径，其中包括 <code>scripts/lobby_new</code> 下全部 [[lobby]] 份以 <code>.lua</code> 结尾的文件。只读客户端标识并与提供的研究包交叉核实，无法从字段名还原服务器公式或断定功能曾完整上线。</p>
+<p>「本地实现」表示可实际操作的同类功能。「部分对应」说明只覆盖流程中的一部分。「仅研读」保留查到的线索。点击文件名查看固定版本，部分编译文件在网页中无法预览。</p>
+<div class="tools"><input id="sysFind" type="search" placeholder="查配装、套装、签到或文件名" aria-label="搜索系统">
+<select id="sysCat" aria-label="系统分类"><option value="">全部分类</option>[[categoryOptions]]</select>
+<select id="sysFlag" aria-label="本地覆盖"><option value="">全部状态</option><option>本地实现</option><option>部分对应</option><option>仅研读</option></select><button id="sysReset">重置</button><output id="sysCount" aria-live="polite"></output><a href="系统与本地实现.csv">下载表格</a></div>
+<div class="scroller" tabindex="0" aria-label="系统与本地实现"><table><thead><tr><th>系统</th><th>文件与可核查标识</th><th>当前处理</th></tr></thead><tbody>[[termRows]]</tbody></table><p class="empty" hidden>没有匹配的系统，请更换关键词。</p></div>
+<details class="hint"><summary>展开[[fightteam]]中出现的 [[modeKinds]] 个模式相关标识</summary><p>[[modesTags]]</p><p>这些标识包括特殊活动和编辑入口。仅凭名字无法判断它们与关卡后缀的一一对应关系。</p></details>
+</section>
+<section id="levels">
+<div class="eyebrow">05　/　仓库目录</div><h2>关卡与模式索引</h2>
+<p class="lead">按文件名筛出 [[mapCount]] 份有编号的关卡配置，涉及 [[levelIds]] 个编号、[[mapNames]] 个不同标注名和 [[suffixCount]] 种后缀。同一场景可能出现多个玩法或多个名称，带难度、节日和昼夜字样的名称也按原样保留。另有一份[[training]]，不计入这 [[mapCount]] 份。当前游戏中可实际游玩的地图列在<a href="#arenas">第二节</a>。</p>
+<p>点后缀筛选，再点一次取消。展开场景标识可查看小地图和环境音的路径记录。</p>
+<div class="bars">[[bars]]</div>
+<div class="tools"><input id="mapFind" type="search" placeholder="查金色农场、level2/ 或场景标识" aria-label="搜索关卡">
+<select id="mapFlag" aria-label="文件后缀"><option value="">全部后缀</option>[[modeOptions]]</select>
+<button id="mapReset">重置</button><output id="mapCount" aria-live="polite"></output><a href="关卡与模式索引.csv">下载表格</a></div>
+<div class="scroller" tabindex="0" aria-label="关卡记录"><table><thead><tr><th>编号</th><th>关卡标注名</th><th>后缀</th><th>场景标识与资源路径</th><th>仓库文件</th></tr></thead><tbody>[[mapRows]]</tbody></table><p class="empty" hidden>没有匹配的关卡，请调整关键词或后缀。</p></div>
+</section>
+<section id="sources">
+<div class="eyebrow">06　/　对照依据</div><h2>资料与范围</h2>
+<p class="lead">本页把 <a href="[[repo]]" target="_blank" rel="noopener">Final-Combat-Project ↗</a> 的文件线索、历史报道、你提供的资料与当前试玩版分开记录。下列链接能帮助核对规则随版本的变化，具体伤害、道具成本、AI 行为和新地图均按本地体验重新设计。</p>
+<ul class="sources">[[refs]]</ul>
+<h3>素材与联机</h3>
+<p>场景参考来自提供的金色农场压缩包和手机录像，角色动作研究另见<a href="角色建模与游戏系统.html">七职业研读</a>。普通连杀标记取自提供的录像画面。仓库中的击杀图集和大厅原曲没有打入游戏。点击大厅「导入大厅曲」可以选本地音频，音频留在当前浏览器。</p>
+<p class="hint">所有页面和截图可在本地查看。打开仓库和历史文章需要联网。游戏入口依赖解压后与本目录并列的「大冲锋.html」。同网房间面向熟人友谊赛，已用本机三个独立浏览器环境验证，包含桌面与模拟触屏。尚未使用多部真机验证无线连接。</p>
+</section>
+</main>
+<footer><a href="#top">回到顶部 ↑</a><a href="../大冲锋.html">游戏大厅</a><a href="七职业入门配装.csv">入门配装</a><a href="系统与本地实现.csv">系统清单</a><a href="关卡与模式索引.csv">关卡清单</a><a href="七职业动画对照.csv">职业动画</a><a href="脚本核查清单.csv">角色脚本</a></footer>
+[[mapLayers]]
+<dialog id="detail" aria-label="查看大图"><div></div><button>关闭</button></dialog>
+<script>
+const one=q=>document.querySelector(q),all=q=>[...document.querySelectorAll(q)]
+const $=id=>document.getElementById(id)
+const zoom=$('detail')
+function openPic(img){
+ zoom.querySelector('div').replaceChildren(img.cloneNode())
+ zoom.showModal()
+}
+all('.zoom').forEach(b=>b.onclick=()=>openPic(b.querySelector('img')))
+all('.aerial').forEach(b=>b.onclick=()=>openPic($('over-'+b.dataset.ref).content.querySelector('img')))
+zoom.onclick=e=>{if(e.target===zoom||e.target.tagName==='BUTTON')zoom.close()}
+all('.role').forEach(btn=>btn.onclick=()=>{
+ all('.role').forEach(tab=>tab.setAttribute('aria-pressed',String(tab===btn)))
+ all('.plan').forEach(panel=>panel.hidden=panel.id!=='kit'+btn.dataset.id)
+ btn.scrollIntoView({inline:'nearest',block:'nearest'})
+})
+function bind(id,prefix){
+ const rows=all('#'+id+' tbody tr'),find=$(prefix+'Find'),flag=$(prefix+'Flag'),category=$(prefix+'Cat')
+ const cache=rows.map(r=>r.textContent.toLowerCase().normalize('NFKC'))
+ const filter=()=>{
+  const words=find.value.toLowerCase().normalize('NFKC').trim().split(/\s+/)
+  let n=0
+  rows.forEach((row,i)=>{
+   row.hidden=!(words.every(w=>cache[i].includes(w))&&(!flag.value||row.dataset.flag===flag.value)&&(!category?.value||row.dataset.scope===category.value))
+   n+=!row.hidden
+  })
+  if(prefix==='map')all('[data-filter]').forEach(btn=>btn.setAttribute('aria-pressed',String(btn.dataset.filter===flag.value)))
+  $(prefix+'Count').textContent=n+' / '+rows.length
+  one('#'+id+' .empty').hidden=!!n
+  one('#'+id+' .scroller').scrollTop=0
+ }
+ find.oninput=flag.onchange=filter
+ if(category)category.onchange=filter
+ $(prefix+'Reset').onclick=()=>{find.value=flag.value='';if(category)category.value='';filter()}
+ if(prefix==='map')all('[data-filter]').forEach(btn=>btn.onclick=()=>{flag.value=flag.value===btn.dataset.filter?'':btn.dataset.filter;filter()})
+ filter()
+}
+bind('levels','map');bind('systems','sys')
+const links=all('nav a').slice(1)
+function scene(){
+ let chosen=null
+ for(const a of links)if(one(a.hash).getBoundingClientRect().top<innerHeight*.35)chosen=a
+ for(const a of links)if(a===chosen)a.setAttribute('aria-current','location');else a.removeAttribute('aria-current')
+}
+addEventListener('scroll',scene,{passive:true});scene()
+</script></body></html>
